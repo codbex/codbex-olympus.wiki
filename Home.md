@@ -6,6 +6,7 @@ Welcome to the Olympus wiki!
   * [Products](products)
   * [Categories](categories)
   * [Attributes](attributes)
+  * [Manufacturers](manufacturers)
 * Sales
   * [Leads](leads)
   * [Opportunities](opportunities)
