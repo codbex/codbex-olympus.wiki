@@ -1,1 +1,4 @@
-Welcome to the codbex-olympus wiki!
+Welcome to the Olympus wiki!
+---
+
+* [Home](/codbex/codbex-olympus/wiki/)
