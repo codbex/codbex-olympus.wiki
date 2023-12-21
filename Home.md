@@ -36,9 +36,9 @@ Welcome to the Olympus wiki!
   * [Timesheets](timesheets)
   * [Project Profitability](project-profitability)
 * Employee
-  * [Employees][employees]
-  * [Teams][teams]
-  * [Departments][departments]
+  * [Employees](employees)
+  * [Teams](teams)
+  * [Departments](departments)
 * Payroll
   * [Salary Structure](salary-structure)
   * [Salary Slip](salary-slip)
