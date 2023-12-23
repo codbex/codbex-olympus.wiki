@@ -50,3 +50,5 @@ Welcome to the Olympus wiki!
   * [UoM](uom)
   * [Currencies](currencies)
   * [Countries](Countries)
+  * [Payment Methods](payment-methods)
+  * [Sent Methods](sent-methods)
