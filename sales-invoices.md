@@ -31,4 +31,17 @@ https://en.wikipedia.org/wiki/Invoice
 
 * Print
 
+### Sales Invoice Item
+
+#### Entity Definition
+
+| Field         | Type     | Length | Calc? | Ref? | Description                                   |
+| ------------- | -------- | ------ | ----- | ---- | --------------------------------------------- |
+| Id            | INTEGER  |        | -     | -    |                                               |
+| SalesInvoice  | INTEGER  |        | -     | yes  | Reference to [Sales Invoice](sales-invoices)  |
+| Name          | VARCHAR  | 2000   | -     | -    | Free text representing Product/Service        |
+| Quantity      | DOUBLE   |        | -     | -    |                                               |
+| Price         | DOUBLE   |        | -     | -    |                                               |
+| Amount        | DOUBLE   |        | -     | -    |                                               |
+
 
