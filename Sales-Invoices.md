@@ -40,13 +40,13 @@ https://en.wikipedia.org/wiki/Invoice
 * Entity Type: `DEPENDENT`
 * Layout Type: `Manage Details Entities`
 
-| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                   |
-| ------------- | -------- | ------ | ----- | ----- | ---- | --------------------------------------------- |
-| Id            | INTEGER  |        | no    | -     | -    |                                               |
-| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices)  |
-| Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service        |
-| Quantity      | DOUBLE   |        | no    | -     | -    |                                               |
-| Price         | DOUBLE   |        | no    | -     | -    |                                               |
-| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                              |
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#sales-invoice)  |
+| Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
+| Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
+| Price         | DOUBLE   |        | no    | -     | -    |                                                             |
+| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 
 
