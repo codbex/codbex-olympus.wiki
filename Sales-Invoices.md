@@ -24,7 +24,9 @@ https://en.wikipedia.org/wiki/Invoice
 | Conditions    | VARCHAR  | 200    | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
-| Name          | VARCHAR  | 200    | yes   | -    | Number/Date/Amount/Customer.Name               |
+| Name          | VARCHAR  | 200    | yes   | -    | Customer.Name/Number/Date/Amount               |
+| UUID          | VARCHAR  | 36     | yes   | -    | Random UUID generated                          |
+| Reference     | VARCHAR  | 36     | -     | -    | Loosely coupled reference via UUID             |
 
 #### Custom Actions
 
