@@ -6,7 +6,7 @@ https://en.wikipedia.org/wiki/Invoice
 
 #### Entity Definition
 
-* Entity Type: `PRIMARY`
+* Entity Type: `Primary Entity`
 * Layout Type: `Manage Master Entities`
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
@@ -37,7 +37,7 @@ https://en.wikipedia.org/wiki/Invoice
 
 #### Entity Definition
 
-* Entity Type: `DEPENDENT`
+* Entity Type: `Dependent Entity`
 * Layout Type: `Manage Details Entities`
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
