@@ -9,6 +9,8 @@ https://en.wikipedia.org/wiki/Invoice
 
 #### Entity Definition
 
+* Entity Type: `PRIMARY`
+
 | Field         | Type     | Length | Calc? | Ref? | Description                                   |
 | ------------- | -------- | ------ | ----- | ---- | --------------------------------------------- |
 | Id            | INTEGER  |        | -     | -    |                                               |
@@ -34,6 +36,8 @@ https://en.wikipedia.org/wiki/Invoice
 ### Sales Invoice Item
 
 #### Entity Definition
+
+* Entity Type: `DEPENDENT`
 
 | Field         | Type     | Length | Calc? | Ref? | Description                                   |
 | ------------- | -------- | ------ | ----- | ---- | --------------------------------------------- |
