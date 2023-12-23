@@ -15,16 +15,16 @@ https://en.wikipedia.org/wiki/Invoice
 | Number        | VARCHAR  | 20     | -     | -    |                                               |
 | Date          | DATE     |        | -     | -    |                                               |
 | Due           | DATE     |        | -     | -    |                                               |
-| Customer      | INTEGER  |        | -     | yes  | Reference to [Customer](customer)             |
+| Customer      | INTEGER  |        | -     | yes  | Reference to [Customer](customers)            |
 | Amount        | DOUBLE   |        | yes   | -    | Updated on SalesInvoiceItem new/update/delete |
-| Currency      | INTEGER  |        | -     | yes  | Reference to [Currency](currency)             |
+| Currency      | INTEGER  |        | -     | yes  | Reference to [Currency](currencies)           |
 | VAT           | DOUBLE   |        | yes   | -    | Updated on SalesInvoiceItem new/update/delete |
 | Discount      | DOUBLE   |        | -     | -    | % Discount                                    |
 | Taxes         | DOUBLE   |        | -     | -    | % Taxes (other than VAT)                      |
 | Total         | DOUBLE   |        | yes   | -    | Updated on SalesInvoiceItem new/update/delete |
 | Conditions    | VARCHAR  | 200    | -     | -    | Conditions about payment                      |
-| PaymentMethod | INTEGER  |        | -     | yes  | Reference to [PaymentMethod](payment-method)  |
-| SentMethod    | INTEGER  |        | -     | yes  | Reference to [SentMethod](sent-method)        |
+| PaymentMethod | INTEGER  |        | -     | yes  | Reference to [PaymentMethod](payment-methods) |
+| SentMethod    | INTEGER  |        | -     | yes  | Reference to [SentMethod](sent-methods)       |
 | Name          | VARCHAR  | 200    | yes   | -    | Number/Date/Amount/Customer.Name              |
 
 #### Custom Actions
