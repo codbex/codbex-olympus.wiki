@@ -8,25 +8,25 @@ https://en.wikipedia.org/wiki/Invoice
 
 * Entity Type: `PRIMARY`
 
-| Field         | Type     | Length | Calc? | Ref? | Description                                    |
-| ------------- | -------- | ------ | ----- | ---- | ---------------------------------------------- |
-| Id            | INTEGER  |        | -     | -    |                                                |
-| Number        | VARCHAR  | 20     | -     | -    |                                                |
-| Date          | DATE     |        | -     | -    |                                                |
-| Due           | DATE     |        | -     | -    |                                                |
-| Customer      | INTEGER  |        | -     | yes  | Reference to [Customer](Customers)             |
-| Amount        | DOUBLE   |        | yes   | -    | Updated on SalesInvoiceItem new/update/delete  |
-| Currency      | INTEGER  |        | -     | yes  | Reference to [Currency](Currencies)            |
-| VAT           | DOUBLE   |        | yes   | -    | Updated on SalesInvoiceItem new/update/delete  |
-| Discount      | DOUBLE   |        | -     | -    | % Discount                                     |
-| Taxes         | DOUBLE   |        | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | yes   | -    | Updated on SalesInvoiceItem new/update/delete  |
-| Conditions    | VARCHAR  | 200    | -     | -    | Conditions about payment                       |
-| PaymentMethod | INTEGER  |        | -     | yes  | Reference to [Payment Method](Payment-Methods) |
-| SentMethod    | INTEGER  |        | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
-| Name          | VARCHAR  | 200    | yes   | -    | Customer.Name/Number/Date/Amount               |
-| UUID          | VARCHAR  | 36     | yes   | -    | Random UUID generated                          |
-| Reference     | VARCHAR  | 36     | -     | -    | Loosely coupled reference via UUID             |
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                |
+| Number        | VARCHAR  | 20     | no    | -     | -    |                                                |
+| Date          | DATE     |        | no    | -     | -    |                                                |
+| Due           | DATE     |        | -     | -     | -    |                                                |
+| Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
+| Amount        | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Amount)                   |
+| Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| VAT           | DOUBLE   |        | -     | yes   | -    | Updated on SalesInvoiceItem new/update/delete  |
+| Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
+| Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
+| Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
+| PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
+| SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
+| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
+| UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
+| Reference     | VARCHAR  | 36     | -     | -     | -    | Loosely coupled reference via UUID             |
 
 #### Custom Actions
 
@@ -38,13 +38,13 @@ https://en.wikipedia.org/wiki/Invoice
 
 * Entity Type: `DEPENDENT`
 
-| Field         | Type     | Length | Calc? | Ref? | Description                                   |
-| ------------- | -------- | ------ | ----- | ---- | --------------------------------------------- |
-| Id            | INTEGER  |        | -     | -    |                                               |
-| SalesInvoice  | INTEGER  |        | -     | yes  | Reference to [Sales Invoice](Sales-Invoices)  |
-| Name          | VARCHAR  | 2000   | -     | -    | Free text representing Product/Service        |
-| Quantity      | DOUBLE   |        | -     | -    |                                               |
-| Price         | DOUBLE   |        | -     | -    |                                               |
-| Amount        | DOUBLE   |        | -     | -    |                                               |
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                   |
+| ------------- | -------- | ------ | ----- | ----- | ---- | --------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                               |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices)  |
+| Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service        |
+| Quantity      | DOUBLE   |        | no    | -     | -    |                                               |
+| Price         | DOUBLE   |        | no    | -     | -    |                                               |
+| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                              |
 
 
