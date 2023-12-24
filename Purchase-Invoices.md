@@ -1,0 +1,53 @@
+Purchase Invoice is a document that a person or company receives when they buy something, giving details of price, payment conditions, etc. 
+
+https://dictionary.cambridge.org/dictionary/english/purchase-invoice
+
+### Purchase Invoice
+
+#### Entity Definition
+
+* Entity Type: `Primary Entity`
+* Layout Type: `Manage Master Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                |
+| Number        | VARCHAR  | 20     | no    | -     | -    |                                                |
+| Date          | DATE     |        | no    | -     | -    |                                                |
+| Due           | DATE     |        | -     | -     | -    |                                                |
+| Supplier      | INTEGER  |        | no    | -     | yes  | Reference to [Suppliers](Suppliers)            |
+| Amount        | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Amount)                |
+| Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
+| Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
+| Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
+| Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
+| PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
+| SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
+| Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
+| Document      | VARCHAR  | 200    | -     | -     | -    | Link to the scanned copy of the document       |
+| Name          | VARCHAR  | 200    | -     | yes   | -    | Supplier.Name/Number/Date/Amount               |
+| UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
+| RefUUID       | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the PurchaseOrder        |
+
+#### Custom Actions
+
+* Print
+
+### Purchase Invoice Item
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field            | Type     | Length | Null? | Calc? | Ref? | Description                                                          |
+| ---------------- | -------- | ------ | ----- | ----- | ---- | -------------------------------------------------------------------- |
+| Id               | INTEGER  |        | no    | -     | -    |                                                                      |
+| PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchase-invoice)  |
+| Name             | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                               |
+| Quantity         | DOUBLE   |        | no    | -     | -    |                                                                      |
+| Price            | DOUBLE   |        | no    | -     | -    |                                                                      |
+| Amount           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                                     |
+
