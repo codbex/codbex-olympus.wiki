@@ -52,3 +52,4 @@ Welcome to the Olympus wiki!
 #### [Countries](Countries)
 #### [Payment Methods](Payment-Methods)
 #### [Sent Methods](Sent-Methods)
+#### [Invoice Statuses](Invoice-Statuses)
