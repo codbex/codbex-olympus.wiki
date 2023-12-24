@@ -1,7 +1,5 @@
 Customer is a person who buys goods or a service
 
-https://dictionary.cambridge.org/dictionary/english/customer
-
 ### Customer
 
 #### Entity Definition
