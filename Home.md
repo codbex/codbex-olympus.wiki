@@ -50,6 +50,7 @@ Welcome to the Olympus wiki!
 #### [UoM](UoM)
 #### [Currencies](Currencies)
 #### [Countries](Countries)
+#### [Cities](Cities)
 #### [Payment Methods](Payment-Methods)
 #### [Sent Methods](Sent-Methods)
 #### [Invoice Statuses](Invoice-Statuses)
