@@ -1,7 +1,5 @@
 Purchase Invoice is a document that a person or company receives when they buy something, giving details of price, payment conditions, etc. 
 
-https://dictionary.cambridge.org/dictionary/english/purchase-invoice
-
 ### Purchase Invoice
 
 #### Entity Definition
