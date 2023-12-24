@@ -1,6 +1,6 @@
-A sales invoice commercial document issued by a seller to a buyer relating to a sale transaction and indicating the products, quantities, and agreed-upon prices for products or services the seller had provided the buyer.
+Sales Invoice is a document sent to a customer with a list of products or services they have bought and their prices, any sales tax, the total amount, and the date before which the customer must pay.
 
-https://en.wikipedia.org/wiki/Invoice
+https://dictionary.cambridge.org/dictionary/english/sales-invoice
 
 ### Sales Invoice
 
@@ -26,9 +26,10 @@ https://en.wikipedia.org/wiki/Invoice
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
 | Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
+| Document      | VARCHAR  | 200    | -     | -     | -    | Link to the scanned copy of the document       |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
-| Reference     | VARCHAR  | 36     | -     | -     | -    | Loosely coupled reference via UUID             |
+| RefUUID       | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the SalesOrder/WorkOrder |
 
 #### Custom Actions
 
