@@ -1,7 +1,5 @@
 Sales Invoice is a document sent to a customer with a list of products or services they have bought and their prices, any sales tax, the total amount, and the date before which the customer must pay.
 
-https://dictionary.cambridge.org/dictionary/english/sales-invoice
-
 ### Sales Invoice
 
 #### Entity Definition
