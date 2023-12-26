@@ -34,14 +34,8 @@ Welcome to the Olympus wiki!
 #### [Purchase Invoices](Purchase-Invoices)
 #### [Credit Notes](Credit-Notes)
 #### [Debit Notes](Debit-Notes)
-#### [Profit and Loss (P&L)](Profit-and-Loss)
-### Payments
 #### [Payments](Payments)
-#### [Received Payments](Received-Payments)
-#### [Sent Payments](Sent-Payments)
-#### [Request Payments](Request-Payments)
-#### [Received Advances](Received-Advances)
-#### [Sent Advances](Sent-Advances)
+#### [Profit and Loss (P&L)](Profit-and-Loss)
 ### Inventory
 #### [Goods Receipts](Goods-Receipts)
 #### [Goods Issues](Goods-Issues)
