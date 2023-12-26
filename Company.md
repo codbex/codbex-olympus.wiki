@@ -30,5 +30,5 @@
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| Company       | INTEGER  |        | no    | -     | yes  | Reference to [Companies](Companies#company)  |
+| Company       | INTEGER  |        | no    | -     | yes  | Reference to [Companies](Companies#company)                 |
 | IBAN          | VARCHAR  | 22     | no    | -     | -    | IBAN of the bank account                                    |
