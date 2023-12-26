@@ -7,16 +7,18 @@ Payment is a document to prove that an amount of money is paid.
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Master Entities`
 
-| Field           | Type     | Length | Null? | Calc? | Ref? | Description                                    |
-| --------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
-| Id              | INTEGER  |        | no    | -     | -    |                                                |
-| Date            | DATE     |        | no    | -     | -    |                                                |
-| AccountInbound  | VARCHAR  | 22     | no    | -     | -    |                                                |
-| AccountOutbound | VARCHAR  | 22     | no    | -     | -    |                                                |
-| Amount          | DOUBLE   |        | no    | -     | -    |                                                |
-| Currency        | INTEGER  |        | no    | -     | yes  | Reference to [Currency](Currencies)            |
-| Reason          | VARCHAR  | 100    | -     | -     | -    |                                                |
-| Description     | VARCHAR  | 100    | -     | -     | -    |                                                |
+| Field            | Type     | Length | Null? | Calc? | Ref? | Description                                    |
+| ---------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
+| Id               | INTEGER  |        | no    | -     | -    |                                                |
+| Date             | DATE     |        | no    | -     | -    |                                                |
+| Valor            | DATE     |        | no    | -     | -    |                                                |
+| AccountIBAN      | VARCHAR  | 22     | no    | -     | -    | Company's registered IBAN                      |
+| CounterpartyIBAN | VARCHAR  | 22     | no    | -     | -    | IBAN of the counterparty                       |
+| CounterpartyName | VARCHAR  | 22     | no    | -     | -    | Name of the counterparty                       |
+| Amount           | DOUBLE   |        | no    | -     | -    |                                                |
+| Currency         | INTEGER  |        | no    | -     | yes  | Reference to [Currency](Currencies)            |
+| Reason           | VARCHAR  | 100    | -     | -     | -    |                                                |
+| Description      | VARCHAR  | 100    | -     | -     | -    |                                                |
 
 #### Custom Actions
 
