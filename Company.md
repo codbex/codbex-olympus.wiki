@@ -1,0 +1,34 @@
+
+
+### Company
+
+#### Entity Definition
+
+* Entity Type: `Primary Entity`
+* Layout Type: `Manage Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                |
+| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the company or the branch              |
+| Responsible   | VARCHAR  | 200    | -     | -     | -    | Name of the legally responsible person         |
+| Email         | VARCHAR  | 100    | -     | -     | -    |                                                |
+| Phone         | VARCHAR  | 20     | -     | -     | -    |                                                |
+| Address       | VARCHAR  | 200    | -     | -     | -    |                                                |
+| PostCode      | VARCHAR  | 20     | -     | -     | -    |                                                |
+| City          | INTEGER  |        | -     | -     | yes  | Reference to [Cities](Cities)                  |
+| Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
+| VAT           | VARCHAR  | 20     | -     | -     | -    | VAT identification number                      |
+
+### Bank Accounts
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| Company       | INTEGER  |        | no    | -     | yes  | Reference to [Companies](Companies#company)  |
+| IBAN          | VARCHAR  | 22     | no    | -     | -    | IBAN of the bank account                                    |
