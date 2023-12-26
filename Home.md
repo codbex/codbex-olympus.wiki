@@ -31,11 +31,18 @@ Welcome to the Olympus wiki!
 #### [Purchase Receipts](Purchase-Receipts)
 ### Billing
 #### [Sales Invoices](Sales-Invoices)
+##### [Sales Invoice Items](Sales-Invoices#sales-invoice-item)
 #### [Purchase Invoices](Purchase-Invoices)
+##### [Purchase Invoice Items](Purchase-Invoices#purchase-invoice-item)
 #### [Credit Notes](Credit-Notes)
 #### [Debit Notes](Debit-Notes)
-#### [Payments](Payments)
 #### [Profit and Loss (P&L)](Profit-and-Loss)
+### Payments
+#### [Payments](Payments)
+##### [Payment Inbound](Payments#payment-inbound)
+##### [Payment Outbound](Payments#payment-outbound)
+##### [Advance Inbound](Payments#advance-inbound)
+##### [Advance Outbound](Payments#advance-outbound)
 ### Inventory
 #### [Goods Receipts](Goods-Receipts)
 #### [Goods Issues](Goods-Issues)
