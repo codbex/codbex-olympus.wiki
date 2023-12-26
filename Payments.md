@@ -32,7 +32,7 @@ Payment is a document to prove that an amount of money is paid.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoice)                 |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoices](Sales-Invoices)                 |
 | Amount        | DOUBLE   |        | no    | -     | -    | Amount assigned for this Sales Invoice                      |
 
 ### Payment Outbound
@@ -45,6 +45,32 @@ Payment is a document to prove that an amount of money is paid.
 | Field           | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | --------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id              | INTEGER  |        | no    | -     | -    |                                                             |
-| PurchaseInvoice | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoice)           |
+| PurchaseInvoice | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoices](Purchase-Invoices)         |
 | Amount          | DOUBLE   |        | no    | -     | -    | Amount assigned for this Purchase Invoice                   |
+
+### Advance Inbound
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| SalesOrder    | INTEGER  |        | no    | -     | yes  | Reference to [Sales Orders](Sales-Orders)                   |
+| Amount        | DOUBLE   |        | no    | -     | -    | Amount assigned for this Sales Order                        |
+
+### Advance Outbound
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field           | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| --------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id              | INTEGER  |        | no    | -     | -    |                                                             |
+| PurchaseOrder   | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Orders](Purchase-Orders)             |
+| Amount          | DOUBLE   |        | no    | -     | -    | Amount assigned for this Purchase Order                     |
 
