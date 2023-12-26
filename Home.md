@@ -40,8 +40,8 @@ Welcome to the Olympus wiki!
 #### [Received Payments](Received-Payments)
 #### [Sent Payments](Sent-Payments)
 #### [Request Payments](Request-Payments)
-#### [Received Advances](Received Advances)
-#### [Sent Advances](Sent Advances)
+#### [Received Advances](Received-Advances)
+#### [Sent Advances](Sent-Advances)
 ### Inventory
 #### [Goods Receipts](Goods-Receipts)
 #### [Goods Issues](Goods-Issues)
