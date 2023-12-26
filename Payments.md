@@ -19,6 +19,7 @@ Payment is a document to prove that an amount of money is paid.
 | Currency         | INTEGER  |        | no    | -     | yes  | Reference to [Currency](Currencies)            |
 | Reason           | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Description      | VARCHAR  | 100    | -     | -     | -    |                                                |
+| Company          | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
 
 #### Custom Actions
 
