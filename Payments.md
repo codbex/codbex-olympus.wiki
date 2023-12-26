@@ -1,0 +1,37 @@
+Payment is a document to prove that an amount of money is paid.
+
+### Payment
+
+#### Entity Definition
+
+* Entity Type: `Primary Entity`
+* Layout Type: `Manage Master Entities`
+
+| Field           | Type     | Length | Null? | Calc? | Ref? | Description                                    |
+| --------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
+| Id              | INTEGER  |        | no    | -     | -    |                                                |
+| Date            | DATE     |        | no    | -     | -    |                                                |
+| AccountInbound  | VARCHAR  | 22     | no    | -     | -    |                                                |
+| AccountOutbound | VARCHAR  | 22     | no    | -     | -    |                                                |
+| Amount          | DOUBLE   |        | no    | -     | -    |                                                |
+| Currency        | INTEGER  |        | no    | -     | yes  | Reference to [Currency](Currencies)            |
+| Reason          | VARCHAR  | 100    | -     | -     | -    |                                                |
+| Description     | VARCHAR  | 100    | -     | -     | -    |                                                |
+
+#### Custom Actions
+
+* Print
+
+### Payment Inbound
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoice)                 |
+| Amount        | DOUBLE   |        | no    | -     | -    | Amount assigned for this Sales Invoice                      |
+
