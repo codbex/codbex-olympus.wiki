@@ -32,8 +32,8 @@ Welcome to the Olympus wiki!
 ### Billing
 #### [Sales Invoices](Sales-Invoices)
 #### [Purchase Invoices](Purchase-Invoices)
-#### [Credit Note](Credit Note)
-#### [Debit Note](Debit Note)
+#### [Credit Note](Credit-Note)
+#### [Debit Note](Debit-Note)
 #### [Payments](Payments)
 #### [Profit and Loss (P&L)](Profit-and-Loss)
 ### Inventory
