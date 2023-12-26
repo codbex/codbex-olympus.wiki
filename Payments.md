@@ -35,3 +35,16 @@ Payment is a document to prove that an amount of money is paid.
 | SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoice)                 |
 | Amount        | DOUBLE   |        | no    | -     | -    | Amount assigned for this Sales Invoice                      |
 
+### Payment Outbound
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field           | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| --------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id              | INTEGER  |        | no    | -     | -    |                                                             |
+| PurchaseInvoice | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoice)           |
+| Amount          | DOUBLE   |        | no    | -     | -    | Amount assigned for this Purchase Invoice                   |
+
