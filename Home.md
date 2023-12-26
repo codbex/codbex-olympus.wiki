@@ -10,6 +10,7 @@ Welcome to the Olympus wiki!
 #### [Product Attributes](Product-Attributes)
 #### [Manufacturers](Manufacturers)
 #### [Company](Company)
+##### [Bank Accounts](Companies#bank-accounts)
 #### [UoM](UoM)
 #### [Currencies](Currencies)
 #### [Countries](Countries)
