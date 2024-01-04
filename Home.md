@@ -5,6 +5,7 @@ Welcome to the Olympus wiki!
 ### Commons
 #### [Customers](Customers)
 #### [Suppliers](Suppliers)
+#### [Users](Users)
 #### [Products](Products)
 #### [Product Categories](Product-Categories)
 #### [Product Attributes](Product-Attributes)
