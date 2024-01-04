@@ -10,8 +10,7 @@ User is a person (accountant) who manages the finances of a company.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the company or the individual          |
-| Contact       | VARCHAR  | 200    | -     | -     | -    | Name of the contact person                     |
+| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the user                               |
 | Email         | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Phone         | VARCHAR  | 20     | -     | -     | -    |                                                |
 
