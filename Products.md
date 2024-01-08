@@ -15,3 +15,4 @@ Product can be item or service that could be sold or purchased.
 | taxId         | VARCHAR  | 20     | no    | -     | yes  | Which tax rate is applicable                   |
 | price         | DOUBLE   | 4      | no    | -     | -    |                                                |
 | unitId        | INTEGER  |        |-      | -     | -    | Refers to the unit of measure for quantity     |
+| quantity      | DOUBLE   |        |-      | -     | -    | How much/many of this product is in stock      |
