@@ -12,4 +12,4 @@ This gives us opportunity to work with different currencies.
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 200    | no    | -     | -    | Name of the currency                           |
 | Code          | VARCHAR  | 100    | -     | -     | -    | International code of the currency             |
-| Rate          | DOUBLE   |        | -     | -     | -    |                                                |
+| Rate          | DOUBLE   |        | -     | -     | -    | The exchange rate against the euro             |
