@@ -14,6 +14,7 @@ Welcome to the Olympus wiki!
 ##### [Bank Accounts](Companies#bank-accounts)
 #### [UoM](UoM)
 #### [Currencies](Currencies)
+#### [TAXes](TAXes)
 #### [Countries](Countries)
 #### [Cities](Cities)
 #### [Payment Methods](Payment-Methods)
