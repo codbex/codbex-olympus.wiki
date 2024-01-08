@@ -1,0 +1,17 @@
+Product can be item or service that could be sold or purchased.
+
+### Product
+
+#### Entity Definition
+
+* Entity Type: `Primary Entity`
+* Layout Type: `Manage Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                |
+| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the product                            |
+| companyId     | VARCHAR  | 100    | no    | -     | yes  | Which company is the product related to        |
+| taxId         | VARCHAR  | 20     | no    | -     | yes  | Which tax rate is applicable                   |
+| price         | DOUBLE   | 4      | no    | -     | -    |                                                |
+| unitId        | INTEGER  |        |-      | -     | -    | Refers to the unit of measure for quantity     |
