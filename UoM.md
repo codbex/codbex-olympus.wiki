@@ -10,4 +10,4 @@ Unit of measure is the way the give quantity of a product.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the user                               |
+| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the UoM                                |
