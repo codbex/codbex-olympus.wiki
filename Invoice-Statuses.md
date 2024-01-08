@@ -10,4 +10,4 @@ Status refers to the state of invoice delivery and payment.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| Name          | ENUM     | 200    | no    | -     | -    | Name of the status                             |
+| Name          | ENUM     |        | no    | -     | -    | Name of the status                             |
