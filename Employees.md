@@ -19,4 +19,6 @@ Employee is someone who is paid to work for someone else.
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
 | IBAN          | VARCHAR  | 34     | -     | -     | -    | Bank account number                            |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Company](Companies)              |
+| Team          | INTEGER  |        | -     | -     | yes  | Reference to [Team](Teams)              |
+
 
