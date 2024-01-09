@@ -1,6 +1,6 @@
-Tax is the rate of added cost that is contributed to the government.
+VAT is the rate of added cost that is contributed to the government.
 
-### TAX
+### VAT
 
 #### Entity Definition
 
