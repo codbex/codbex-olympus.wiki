@@ -27,3 +27,21 @@ Sale Order confirms the sale of goods or services, once it is done, an invoice c
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
 | UUID          | VARCHAR  | 36     | no    | -     | -    |                                                |
 
+
+### Sales Order Item
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| Sales Order   | INTEGER  |        | no    | -     | yes  | Reference to [Sales Order](Sales-Orders#sales-order)        |
+| Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
+| Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
+| Price         | DOUBLE   |        | no    | -     | -    |                                                             |
+| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+
+
