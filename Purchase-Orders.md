@@ -10,7 +10,7 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| UUID          | VARCHAR  | 36     | no    | -     | -    |                                                |
+| Number        | VARCHAR  | 10     | no    | -     | -    |                                                |
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Due           | DATE     |        | -     | -     | -    |                                                |
 | Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
@@ -25,3 +25,4 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
+| UUID          | VARCHAR  | 36     | no    | -     | -    |                                                |
