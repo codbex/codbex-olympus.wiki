@@ -1,4 +1,4 @@
-Product can be item or service that could be sold or purchased.
+Product can be an item or service that could be sold or purchased.
 
 ### Product
 
@@ -11,9 +11,8 @@ Product can be item or service that could be sold or purchased.
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 200    | no    | -     | -    | Name of the product                            |
-| CompanyId     | INTEGER  |        | no    | -     | yes  | Which company is the product related to        |
-| CategoryId    | INTEGER  |        | no    | -     | yes  | Which category is the product in               |
-| TaxId         | VARCHAR  | 20     | no    | -     | yes  | Which tax rate is applicable                   |
+| Company       | INTEGER  |        | no    | -     | yes  | Which company is the product related to        |
+| Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in               |
+| VAT           | INTEGER  | 20     | no    | -     | yes  | Which tax rate is applicable                   |
 | Price         | DOUBLE   | 4      | no    | -     | -    |                                                |
-| UoMId        | INTEGER  |        |-      | -     | -    | Refers to the unit of measure for quantity     |
-| Quantity      | DOUBLE   |        |-      | -     | -    | How much/many of this product is in stock      |
+| Total         | DOUBLE   |        | -     | yes   | -    | Price + VAT                                    |
