@@ -9,4 +9,4 @@
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 200    | no    | -     | -    | Name of the city                               |
-| CountryId     | INTEGER  | 100    | -     | -     | yes  | Reference to the country                       |
+| Country       | INTEGER  | 100    | -     | -     | yes  | Reference to the country                       |
