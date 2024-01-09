@@ -13,9 +13,25 @@ Product can be an item or service that could be sold or purchased.
 | Model         | VARCHAR  | 200    | no    | -     | -    | Name of the product                            |
 | Company       | INTEGER  |        | no    | -     | yes  | Which company is the product related to        |
 | Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in               |
-| SKU           | VARCHAR  | 64     | no    | -     | -    |                                                |
-| UPC           | VARCHAR  | 20     | no    | -     | -    |                                                |
-| EAN           | VARCHAR  | 20     | no    | -     | -    |                                                |
-| Jan           | VARCHAR  | 20     | no    | -     | -    |                                                |
-| Price         | DOUBLE   | 4      | no    | -     | -    |                                                |
-| Total         | DOUBLE   |        | -     | yes   | -    | Price + VAT                                    |
+| SKU           | VARCHAR  | 64     | -     | -     | -    |                                                |
+| UPC           | VARCHAR  | 20     | -     | -     | -    |                                                |
+| EAN           | VARCHAR  | 20     | -     | -     | -    |                                                |
+| Jan           | VARCHAR  | 20     | -     | -     | -    |                                                |
+| ISBN          | VARCHAR  | 20     | -     | -     | -    |                                                |
+| MPN           | VARCHAR  | 20     | -     | -     | -    |                                                |
+| Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the manufacturer                  |
+| Location      | VARCHAR  | 20     | -     | -     | -    |                                                |
+| Quantity      | INTEGER  |        | -     | -     | -    |                                                |
+| Image         | VARCHAR  | 225    | -     | -     | -    |                                                |
+| Shipping      | TINYINT  | 1      | -     | -     | -    |                                                |
+| Price         | DECIMAL  | 4      | no    | -     | -    |                                                |
+| Points        | INTEGER  | 8      | -     | -     | -    |                                                |
+| DateAvailable | DATE     | 20     | -     | -     | -    |                                                |
+| Weight        | DECIMAL  | 20     | no    | -     | -    |                                                |
+| Length        | DECIMAL  | 20     | no    | -     | -    |                                                |
+| Height        | DECIMAL  | 20     | no    | -     | -    |                                                |
+| Subtract      | TINYINT  | 1      | no    | -     | -    |                                                |
+| Minimum       | INTEGER  | 10     | no    | -     | -    |                                                |
+| DateAdded     | TIMESTAMP| 20     | no    | -     | -    |                                                |
+| DateModified  | TIMESTAMP| 20     | -     | -     | -    |                                                |
+| StockStatus   | IINTEGER |        | no    | yes   | -    |                                                |
