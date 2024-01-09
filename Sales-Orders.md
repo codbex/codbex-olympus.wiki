@@ -19,7 +19,7 @@ Sale Order confirms the sale of goods or services, once it is done, an invoice c
 | VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount + VAT + %Taxes              |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
