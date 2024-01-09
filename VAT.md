@@ -10,6 +10,6 @@ VAT is the rate of added cost that is contributed to the government.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| Name          | VARCHAR  | 200    | no    | -     | -    | Type of Tax                                    |
+| Name          | VARCHAR  | 200    | no    | -     | -    | VAT Type                                       |
 | Rate          | DOUBLE   |        | no    | -     | -    |                                                |
 
