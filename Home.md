@@ -13,6 +13,7 @@ Welcome to the Olympus wiki!
 #### [Companies](Companies)
 ##### [Bank Accounts](Companies#bank-accounts)
 #### [UoM](UoM)
+#### [Dimensions](Dimensions)
 #### [Currencies](Currencies)
 #### [VAT](VAT)
 #### [Countries](Countries)
