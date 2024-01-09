@@ -16,5 +16,7 @@ Lead is a contact that could become potential customer
 | Phone         | VARCHAR  | 20     | -     | -     | -    |                                                |
 
 
+#### Custom Actions
 
+* Make Opportunity from this Lead
 
