@@ -27,6 +27,10 @@ Sale Order confirms the sale of goods or services, once it is done, an invoice c
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
 | UUID          | VARCHAR  | 36     | no    | -     | -    |                                                |
 
+#### Custom Actions
+
+* Generate Invoice
+
 
 ### Sales Order Item
 
