@@ -41,6 +41,7 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | Purchase Order| INTEGER  |        | no    | -     | yes  |Reference to [Purchase Order](Purchase-Orders#purchase-order)|
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
+| UoM           | INTEGER  |        | no    | -     | -    | Reference to [UoM](UoM#UoM)                                 |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 
