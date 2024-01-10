@@ -1,4 +1,4 @@
-Quotation is an exact request for products/services.
+Quotation is an offer on request for products/services.
 
 ### Quotation
 
@@ -13,6 +13,12 @@ Quotation is an exact request for products/services.
 | Name          | VARCHAR  | 200    | no    | -     | -    | Name of the company or the individual          |
 | Date          | DATE     |        | -     | -     | -    | Name of the contact person                     |
 | Customer      | INTEGER  |        | -     | -     | yes  | Reference to [Customer](Customers#customers)   |
+| Amount        | DOUBLE   |        | -     | yes   | -    | SUM(QuotationItem.Amount)                      |
+| Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(QuotationItem.VAT)                         |
+| Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
+| Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
 
 
 #### Quotation Item
@@ -23,3 +29,5 @@ Quotation is an exact request for products/services.
 | Quotation     | INTEGER  |        | no    | -     | yes  | Reference to [Quotation](Quotation#quotation)  |
 | Quantity      | DOUBLE   |        | -     | -     | -    |                                                |
 | UoM           | INTEGER  |        | -     | -     |      | Reference to [UoM](UoM#UoM)                    |
+| Price         | DOUBLE   |        | no    | -     | -    |                                                |
+| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                               |
