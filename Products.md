@@ -19,9 +19,10 @@ Product can be an item or service that could be sold or purchased.
 | Jan           | VARCHAR  | 20     | -     | -     | -    |                                                |
 | ISBN          | VARCHAR  | 20     | -     | -     | -    |                                                |
 | MPN           | VARCHAR  | 20     | -     | -     | -    |                                                |
-| Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the [Manufacturer](Manufacturers#manufaturers)|
+| Manufacturer  | INTEGER  |        | -     | -     | -    |Reference to the [Manufacturer](Manufacturers#manufaturers)|
 | Location      | VARCHAR  | 20     | -     | -     | -    |                                                |
-| Quantity      | INTEGER  |        | -     | -     | -    |                                                |
+| Quantity      | INTEGER  |        | -     | -     | -    |Reference to the [UoM](UoM#UoM)|
+| UoM           | INTEGER  |        | -     | -     | -    |                                                |
 | Image         | VARCHAR  | 225    | -     | -     | -    |                                                |
 | Shipping      | TINYINT  | 1      | -     | -     | -    |                                                |
 | Price         | DECIMAL  | 4      | no    | -     | -    |                                                |
