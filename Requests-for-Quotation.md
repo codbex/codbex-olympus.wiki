@@ -25,7 +25,7 @@ Request for quotation is used to obtain an offer for particular services/product
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| Request       | INTEGER  |        | no    | -     | yes  | Reference to [Request for Quotation](Requests-for-Quotation#requestsForQuotation)|
+| Request       | INTEGER  |        | no    | -     | yes  | Reference to [Request](Requests-for-Quotation#requests-for-quotation)|
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
