@@ -19,7 +19,7 @@ Product can be an item or service that could be sold or purchased.
 | Jan           | VARCHAR  | 20     | -     | -     | -    |                                                |
 | ISBN          | VARCHAR  | 20     | -     | -     | -    |                                                |
 | MPN           | VARCHAR  | 20     | -     | -     | -    |                                                |
-| Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the manufacturer                  |
+| Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the [Manufacturer](Manufacturers#manufaturers)|
 | Location      | VARCHAR  | 20     | -     | -     | -    |                                                |
 | Quantity      | INTEGER  |        | -     | -     | -    |                                                |
 | Image         | VARCHAR  | 225    | -     | -     | -    |                                                |
