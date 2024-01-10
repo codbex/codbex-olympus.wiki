@@ -20,6 +20,10 @@ Quotation is an offer on request for products/services.
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
 | Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
 
+#### Custom Actions
+
+* Create Sales Order
+
 
 #### Quotation Item
 
