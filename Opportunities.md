@@ -18,7 +18,7 @@ Opportunity is a Lead that has more concrete interest in being a customer
 | PostCode      | VARCHAR  | 20     | -     | -     | -    |                                                |
 | City          | INTEGER  |        | -     | -     | yes  | Reference to [Cities](Cities)                  |
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
-| Lead          | INTEGER  |        | no    | -     | -    | Reference to [Lead](Leads)                     |
+| Lead          | INTEGER  |        | no    | -     | yes  | Reference to [Lead](Leads)                     |
 
 
 #### Custom Actions
