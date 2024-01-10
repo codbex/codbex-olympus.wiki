@@ -45,6 +45,7 @@ Sale Order confirms the sale of goods or services, once it is done, an invoice c
 | Sales Order   | INTEGER  |        | no    | -     | yes  | Reference to [Sales Order](Sales-Orders#sales-order)        |
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
+| UoM           | INTEGER  |        | no    | -     | -    | Reference to [UoM](UoM#UoM)                                 |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 
