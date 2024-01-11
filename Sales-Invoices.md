@@ -16,10 +16,9 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
 | Amount        | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Amount)                   |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount + VAT + %Taxes              |
+| Total         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Total) - %Discount + %Taxes|
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
@@ -49,5 +48,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
 | VAT           | INTEGER  |        | -     | yes   | -    | Reference to [VAT](VAT#vat)                                 |
-| Amount        | DOUBLE   |        | -     | yes   | -    | (Quantity + %VAT) * Price                                   |
+| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount + % VAT                                              |
+
 
