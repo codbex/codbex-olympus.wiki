@@ -18,7 +18,8 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Total) - %Discount + %Taxes|
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Amount * %VAT)         |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount + VAT - %Discount + %Taxes              |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
