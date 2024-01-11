@@ -26,8 +26,6 @@ Welcome to the Olympus wiki!
 #### [Opportunities](Opportunities)
 #### [Quotations](Quotations)
 #### [Sales Orders](Sales-Orders)
-#### [Delivery Notes](Delivery-Notes)
-#### [Waybills](Waybills)
 ### Procurement
 #### [Requests for Quotation](Requests-for-Quotation)
 #### [Supplier Quotations](Supplier-Quotations)
@@ -66,5 +64,8 @@ Welcome to the Olympus wiki!
 #### [Salary Slip](Salary-Slip)
 #### [Payroll Entry](Payroll-Entry)
 #### [Payroll Journal](Payroll-Journal)
+### Shipping
+#### [Delivery Notes](Delivery-Notes)
+#### [Waybills](Waybills)
 ### Settings
 #### Defaults
