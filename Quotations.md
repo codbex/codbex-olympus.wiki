@@ -19,6 +19,7 @@ Quotation is a document that offers requested products/services.
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
 | Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
+| Confirmation  | TINYINT  | 1      | -     |-      | -    | Confirmation allows us to create Sales Order   |
 
 #### Custom Actions
 
