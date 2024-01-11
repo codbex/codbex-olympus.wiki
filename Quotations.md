@@ -15,10 +15,9 @@ Quotation is a document that offers requested products/services.
 | Customer      | INTEGER  |        | -     | -     | yes  | Reference to [Customer](Customers#customers)   |
 | Amount        | DOUBLE   |        | -     | yes   | -    | SUM(QuotationItem.Amount)                      |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(QuotationItem.VAT)                         |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount - VAT - %Taxes              |
+| Total         | DOUBLE   |        | -     | yes   | -    | SUM(QuotationItem.Total) - %Discount + %Taxes  |
 | Status        | VARCHAR  |        | -     |-      | -    | Quotation needs to be confirmed                |
 
 #### Custom Actions
@@ -36,3 +35,6 @@ Quotation is a document that offers requested products/services.
 | UoM           | INTEGER  |        | -     | -     |      | Reference to [UoM](UoM#UoM)                    |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                               |
+| VAT           | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                    |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount + %VAT                                  |
+
