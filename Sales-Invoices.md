@@ -18,7 +18,8 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Total) - %Discount + %Taxes|
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Amount * %VAT)            |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount + VAT - %Discount + %Taxes              |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
