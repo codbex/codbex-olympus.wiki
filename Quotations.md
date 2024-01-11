@@ -37,5 +37,4 @@ Quotation is a document that offers requested products/services.
 | Price         | DOUBLE   |        | no    | -     | -    |                                                |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                               |
 | VAT           | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                    |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount + %VAT                                  |
 
