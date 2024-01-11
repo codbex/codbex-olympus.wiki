@@ -50,6 +50,5 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
 | VAT           | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                 |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount + % VAT                                              |
 
 
