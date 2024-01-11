@@ -1,4 +1,4 @@
-Quotation is an offer on request for products/services.
+Quotation is a document that offers requested products/services.
 
 ### Quotation
 
