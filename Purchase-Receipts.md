@@ -15,7 +15,7 @@ Purchase Receipt is a document that a person or company receives when they buy s
 | Supplier      | INTEGER  |        | no    | -     | yes  | Reference to [Suppliers](Suppliers)            |
 | Amount        | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseReceiptItem.Amount)                |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseReceiptItem.VAT)                   |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseReceiptItem.Amount * %VAT)         |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
 | Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount + VAT + %Taxes              |
