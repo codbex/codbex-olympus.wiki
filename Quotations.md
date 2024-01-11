@@ -17,7 +17,8 @@ Quotation is a document that offers requested products/services.
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | SUM(QuotationItem.Total) - %Discount + %Taxes  |
+| VAT           | DOUBLE   |        | -     | -     | -    | SUM(QuotationItem.Amount * %VAT)               |
+| Total         | DOUBLE   |        | -     | yes   | -    | Amount + VAT - %Discount + %Taxes  |
 | Status        | VARCHAR  |        | -     |-      | -    | Quotation needs to be confirmed                |
 
 #### Custom Actions
