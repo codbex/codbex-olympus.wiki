@@ -50,5 +50,4 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Price            | DOUBLE   |        | no    | -     | -    |                                                                      |
 | VAT              | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                 |
 | Amount           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
-| Total            | DOUBLE   |        | -     | yes   | -    | Amount + % Vat                                              |
 
