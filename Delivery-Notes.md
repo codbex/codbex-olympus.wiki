@@ -1,4 +1,4 @@
-Delivery Notes is a document about shipping details of an order. 
+Delivery Note is a document about shipping details of an order. 
 
 ### Purchase Invoice
 
