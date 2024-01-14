@@ -20,7 +20,6 @@ Welcome to the Olympus wiki!
 #### [Cities](Cities)
 #### [Payment Methods](Payment-Methods)
 #### [Sent Methods](Sent-Methods)
-#### [Invoice Statuses](Invoice-Statuses)
 ### Sales
 #### [Leads](Leads)
 #### [Opportunities](Opportunities)
@@ -38,7 +37,10 @@ Welcome to the Olympus wiki!
 ##### [Purchase Invoice Items](Purchase-Invoices#purchase-invoice-item)
 #### [Credit Notes](Credit-Notes)
 #### [Debit Notes](Debit-Notes)
-#### [Profit and Loss (P&L)](Profit-and-Loss)
+#### Reports
+##### [Profit and Loss (P&L)](Profit-and-Loss)
+#### Settings
+##### [Sales Invoice Statuses](Sales-Invoice-Statuses)
 ### Payments
 #### [Payments](Payments)
 ##### [Payment Inbound](Payments#payment-inbound)
