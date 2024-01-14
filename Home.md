@@ -54,10 +54,12 @@ Welcome to the Olympus wiki!
 #### [Accounts](Accounts)
 #### [Transactions](Transactions)
 #### Reports
-#### [Sales Journals](Sales-Journals)
-#### [Purchase Journals](Purchase-Journals)
-#### [Financial Journals](Financial-Journals)
-#### [Other Journals](Other-Journals)
+##### [Sales Journals](Sales-Journals)
+##### [Purchase Journals](Purchase-Journals)
+##### [Financial Journals](Financial-Journals)
+##### [Other Journals](Other-Journals)
+#### Settings
+##### [Transaction Directions](Transaction-Directions)
 ### Inventory
 #### [Goods Receipts](Goods-Receipts)
 #### [Goods Issues](Goods-Issues)
