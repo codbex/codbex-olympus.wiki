@@ -43,10 +43,7 @@ Welcome to the Olympus wiki!
 ##### [Sent Methods](Sent-Methods)
 ### Payments
 #### [Payments](Payments)
-##### [Payment Sales Invoices](Payments#payment-sales-invoice)
-##### [Payment Purchase Invoices](Payments#payment-purchase-invoice)
-##### [Payment Sales Orders](Payments#payment-sales-order)
-##### [Payment Purchase Invoice](Payments#payment-purchase-order)
+##### [Payment Links](Payments#payment-link)
 #### [Payments Customer](Payments-Customer)
 #### [Payments Supplier](Payments-Supplier)
 #### [Payments Employee](Payments-Employee)
