@@ -43,10 +43,16 @@ Welcome to the Olympus wiki!
 ##### [Sent Methods](Sent-Methods)
 ### Payments
 #### [Payments](Payments)
-##### [Payment Inbound](Payments#payment-inbound)
-##### [Payment Outbound](Payments#payment-outbound)
-##### [Advance Inbound](Payments#advance-inbound)
-##### [Advance Outbound](Payments#advance-outbound)
+##### [Payment Sales Invoices](Payments#payment-sales-invoice)
+##### [Payment Purchase Invoices](Payments#payment-purchase-invoice)
+##### [Payment Sales Orders](Payments#payment-sales-order)
+##### [Payment Purchase Invoice](Payments#payment-purchase-order)
+#### [Payments Customer](Payments-Customer)
+#### [Payments Supplier](Payments-Supplier)
+#### [Payments Employee](Payments-Employee)
+#### Settings
+##### [Payment Types](Payment-Types)
+##### [Payment Directions](Payment-Directions)
 ### Accounting
 #### [Accounts](Accounts)
 #### [Transactions](Transactions)
