@@ -45,6 +45,10 @@ Welcome to the Olympus wiki!
 ##### [Payment Outbound](Payments#payment-outbound)
 ##### [Advance Inbound](Payments#advance-inbound)
 ##### [Advance Outbound](Payments#advance-outbound)
+### Accounting
+#### [Accounts](Accounts)
+#### [Transactions](Transactions)
+#### [Journal](Journal)
 ### Inventory
 #### [Goods Receipts](Goods-Receipts)
 #### [Goods Issues](Goods-Issues)
