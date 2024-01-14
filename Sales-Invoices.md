@@ -28,7 +28,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
-| RefUUID       | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the SalesOrder/WorkOrder |
+| Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the SalesOrder/WorkOrder |
 
 #### Custom Actions
 
