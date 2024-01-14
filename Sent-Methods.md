@@ -11,3 +11,10 @@ Sent Method refers to the way a product is delivered.
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | ENUM     |        | no    | -     | -    | Name of the method                             |
+
+#### Predefined Data
+
+| Id | Name                 |
+| -- | -------------------- |
+| 1  | e-mail               |
+| 2  | Courier              |
