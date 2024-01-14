@@ -28,7 +28,7 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Supplier.Name/Number/Date/Amount               |
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
-| RefUUID       | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the PurchaseOrder        |
+| Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the PurchaseOrder        |
 
 #### Custom Actions
 
