@@ -12,5 +12,5 @@ Transactions representing journal entries
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Date          | DATE     |        | no    | -     | -    | The transaction date                           |
 | Account       | INTEGER  |        | no    | -     | -    | The account reference to [Account](Accounts)   |
-| Direction     | INTEGER  |        | no    | -     | -    | Reference to [Transaction Directions](Transaction Directions) |
+| Direction     | INTEGER  |        | no    | -     | -    | Reference to [Transaction Directions](Transaction-Directions) |
 | Reference     | INTEGER  |        | no    | -     | -    | Reference via UUID of the source document      |
