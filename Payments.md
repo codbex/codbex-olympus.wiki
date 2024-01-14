@@ -40,6 +40,6 @@ Payment is a document to prove that an amount of money is paid.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| Payment       | INTEGER  |        | no    | -     | yes  | Reference to [Payment](Payment#payment)                     |
+| Payment       | INTEGER  |        | no    | -     | yes  | Reference to [Payment](Payments#payment)                     |
 | Reference     | VARCHAR  | 36     | no    | yes   | -    | Reference via UUID of the source document                   |
 | Amount        | DOUBLE   |        | no    | -     | -    | Amount assigned for this Sales Invoice                      |
