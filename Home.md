@@ -18,8 +18,6 @@ Welcome to the Olympus wiki!
 #### [VAT](VAT)
 #### [Countries](Countries)
 #### [Cities](Cities)
-#### [Payment Methods](Payment-Methods)
-#### [Sent Methods](Sent-Methods)
 ### Sales
 #### [Leads](Leads)
 #### [Opportunities](Opportunities)
@@ -41,6 +39,8 @@ Welcome to the Olympus wiki!
 ##### [Profit and Loss (P&L)](Profit-and-Loss)
 #### Settings
 ##### [Sales Invoice Statuses](Sales-Invoice-Statuses)
+##### [Payment Methods](Payment-Methods)
+##### [Sent Methods](Sent-Methods)
 ### Payments
 #### [Payments](Payments)
 ##### [Payment Inbound](Payments#payment-inbound)
