@@ -1,6 +1,6 @@
 Status refers to the state of invoice delivery and payment.
 
-### Invoice Status
+### Sales Invoice Status
 
 #### Entity Definition
 
