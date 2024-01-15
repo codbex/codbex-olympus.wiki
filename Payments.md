@@ -24,6 +24,9 @@ Payment is a document to prove that an amount of money is paid.
 | Type             | INTEGER  |        | no    | -     | -    | Reference to [Payment Type](Payment-Types)     |
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | INTEGER  |        | no    | -     | -    | Reference via UUID of the source document      |
+| Customer         | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
+| Supplier         | INTEGER  |        | no    | -     | yes  | Reference to [Supplier](Suppliers)             |
+| Employee         | INTEGER  |        | no    | -     | yes  | Reference to [Employee](Employees)             |
 
 #### Custom Actions
 
