@@ -14,7 +14,7 @@ Payment is a document to prove that an amount of money is paid.
 | Valor            | DATE     |        | no    | -     | -    |                                                |
 | CompanyIBAN      | VARCHAR  | 22     | no    | -     | -    | Company's registered IBAN                      |
 | CounterpartyIBAN | VARCHAR  | 22     | no    | -     | -    | IBAN of the counterparty                       |
-| CounterpartyName | VARCHAR  | 22     | no    | -     | -    | Name of the counterparty                       |
+| CounterpartyName | VARCHAR  | 100    | no    | -     | -    | Name of the counterparty                       |
 | Amount           | DOUBLE   |        | no    | -     | -    |                                                |
 | Currency         | INTEGER  |        | no    | -     | yes  | Reference to [Currency](Currencies)            |
 | Reason           | VARCHAR  | 100    | -     | -     | -    |                                                |
