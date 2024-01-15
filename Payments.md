@@ -20,8 +20,8 @@ Payment is a document to prove that an amount of money is paid.
 | Reason           | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Description      | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Company          | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
-| Direction        | INTEGER  |        | no    | -     | -    | 1 for incoming and -1 for outgoing             |
-| Type             | INTEGER  |        | no    | -     | -    | Reference to [Payment Type](Payment-Types)     |
+| Direction        | INTEGER  |        | no    | -     | yes  | Reference to [Payment Direction](Payment-Direction) |
+| Type             | INTEGER  |        | no    | -     | yes  | Reference to [Payment Type](Payment-Types)     |
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | INTEGER  |        | no    | -     | -    | Reference via UUID of the source document      |
 | Customer         | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
