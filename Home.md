@@ -46,7 +46,6 @@ Welcome to the Olympus wiki!
 ### Payments
 #### [Payments](Payments)
 #### Settings
-##### [Payment Types](Payment-Types)
 ##### [Payment Directions](Payment-Directions)
 ### Accounting
 #### [Accounts](Accounts)
