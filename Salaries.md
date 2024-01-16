@@ -13,10 +13,10 @@ Salary is the structure as well as the Net, Gross and Total amounts per Employee
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Employee.Name/StartDate/EndDate                |
 | Employee      | INTEGER  |        | no    | -     | yes  | Reference to [Employee](Employees)             |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
+| Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
 | Net           | DOUBLE   |        | -     | yes   | -    |                                                |
 | Gross         | DOUBLE   |        | -     | yes   | -    |                                                |
 | Total         | DOUBLE   |        | -     | yes   | -    |                                                |
-| Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
 
 
 #### Custom Actions
