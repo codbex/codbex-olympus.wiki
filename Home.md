@@ -31,8 +31,10 @@ Welcome to the Olympus wiki!
 ### Billing
 #### [Sales Invoices](Sales-Invoices)
 ##### [Sales Invoice Items](Sales-Invoices#sales-invoice-item)
+##### [Sales Invoice Payments](Sales-Invoices#sales-invoice-payment)
 #### [Purchase Invoices](Purchase-Invoices)
 ##### [Purchase Invoice Items](Purchase-Invoices#purchase-invoice-item)
+##### [Purchase Invoice Payments](Purchase-Invoices#purchase-invoice-payment)
 #### [Credit Notes](Credit-Notes)
 #### [Debit Notes](Debit-Notes)
 #### Reports
@@ -43,10 +45,6 @@ Welcome to the Olympus wiki!
 ##### [Sent Methods](Sent-Methods)
 ### Payments
 #### [Payments](Payments)
-##### [Payment Links](Payments#payment-link)
-#### [Payments Customer](Payments-Customer)
-#### [Payments Supplier](Payments-Supplier)
-#### [Payments Employee](Payments-Employee)
 #### Settings
 ##### [Payment Types](Payment-Types)
 ##### [Payment Directions](Payment-Directions)
