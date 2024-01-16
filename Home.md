@@ -72,8 +72,8 @@ Welcome to the Olympus wiki!
 #### [Teams](Teams)
 #### [Departments](Departments)
 ### Payroll
-#### [Salary](Salary)
-##### [Salary Items](Salary#salary-item)
+#### [Salaries](Salaries)
+##### [Salary Items](Salaries#salary-item)
 #### [Payslips](Payslips)
 ##### [Payslip Items](Payslips#payslip-item)
 ##### [Payslip Payments](Payslips#payslip-payment)
