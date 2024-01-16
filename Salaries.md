@@ -12,8 +12,6 @@ Salary is the structure as well as the Net, Gross and Total amounts per Employee
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Employee.Name/StartDate/EndDate                |
 | Employee      | INTEGER  |        | no    | -     | yes  | Reference to [Employee](Employees)             |
-| StartDate     | DATE     |        | no    | -     | -    |                                                |
-| EndDate       | DATE     |        | no    | -     | -    |                                                |
 | Net           | DOUBLE   |        | -     | yes   | -    |                                                |
 | Gross         | DOUBLE   |        | -     | yes   | -    |                                                |
 | Total         | DOUBLE   |        | -     | yes   | -    |                                                |
