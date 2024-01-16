@@ -72,10 +72,13 @@ Welcome to the Olympus wiki!
 #### [Teams](Teams)
 #### [Departments](Departments)
 ### Payroll
-#### [Salary Structure](Salary-Structure)
-#### [Salary Slip](Salary-Slip)
-#### [Payroll Entry](Payroll-Entry)
-#### [Payroll Journal](Payroll-Journal)
+#### [Salary](Salary)
+##### [Salary Items](Salary#salary-item)
+#### [Payslips](Payslips)
+##### [Payslip Items](Payslips#payslip-item)
+##### [Payslip Payments](Payslips#payslip-payment)
+#### Settings
+##### [Salary Item Directions](Salary-Item-Directions)
 ### Shipping
 #### [Delivery Notes](Delivery-Notes)
 #### [Waybills](Waybills)
