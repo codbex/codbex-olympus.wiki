@@ -51,4 +51,19 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | VAT           | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                 |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 
+### Sales Invoice Payment
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#sales-invoice)  |
+| Payment       | INTEGER  |        | no    | -     | yes  | Reference to [Payment](Payments#payment)                    |
+| Amount        | DOUBLE   |        | -     | -     | -    | Amount from the payment assigned to this invoice            |
+
+
 
