@@ -48,6 +48,19 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Name             | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                               |
 | Quantity         | DOUBLE   |        | no    | -     | -    |                                                                      |
 | Price            | DOUBLE   |        | no    | -     | -    |                                                                      |
-| VAT              | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                 |
-| Amount           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| VAT              | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                          |
+| Amount           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                                     |
 
+### Purchase Invoice Payment
+
+#### Entity Definition
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+
+| Field            | Type     | Length | Null? | Calc? | Ref? | Description                                                          |
+| ---------------- | -------- | ------ | ----- | ----- | ---- | -------------------------------------------------------------------- |
+| Id               | INTEGER  |        | no    | -     | -    |                                                                      |
+| PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchase-invoice)  |
+| Payment          | INTEGER  |        | no    | -     | yes  | Reference to [Payment](Payments#payment)                             |
+| Amount           | DOUBLE   |        | -     | -     | -    | Amount from the payment assigned to this invoice                     |
