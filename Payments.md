@@ -24,25 +24,8 @@ Payment is a document to prove that an amount of money is paid.
 | Type             | INTEGER  |        | no    | -     | yes  | Reference to [Payment Type](Payment-Types)     |
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | VARCHAR  | 36     | no    | -     | -    | Reference via UUID of the source document      |
-| Customer         | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
-| Supplier         | INTEGER  |        | no    | -     | yes  | Reference to [Supplier](Suppliers)             |
-| Employee         | INTEGER  |        | no    | -     | yes  | Reference to [Employee](Employees)             |
 
 #### Custom Actions
 
 * Print
 * Reconcile
-
-### Payment Link
-
-#### Entity Definition
-
-* Entity Type: `Dependent Entity`
-* Layout Type: `Manage Details Entities`
-
-| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
-| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
-| Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| Payment       | INTEGER  |        | no    | -     | yes  | Reference to [Payment](Payments#payment)                     |
-| Reference     | VARCHAR  | 36     | no    | yes   | -    | Reference via UUID of the source document                   |
-| Amount        | DOUBLE   |        | no    | -     | -    | Amount assigned for this Sales Invoice                      |
