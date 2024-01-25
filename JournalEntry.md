@@ -1,6 +1,6 @@
-Transactions representing journal entries
+Journal entries keeps the track of the General Ledger
 
-### Transaction
+### JournalEntry
 
 #### Entity Definition
 
