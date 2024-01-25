@@ -3,7 +3,7 @@ Welcome to the Olympus wiki!
 
 [Home](/codbex/codbex-olympus/wiki/)
 
-# Commons
+### Commons
 
 * [Customers](Customers)
 * [Suppliers](Suppliers)
@@ -13,7 +13,7 @@ Welcome to the Olympus wiki!
 * [Product Attributes](Product-Attributes)
 * [Manufacturers](Manufacturers)
 * [Companies](Companies)
-  * [Bank Accounts](Companies#bank-accounts)
+  * [Bank Accounts](Companies###bank-accounts)
 * [UoM](UoM)
 * [Dimensions](Dimensions)
 * [Currencies](Currencies)
@@ -21,28 +21,28 @@ Welcome to the Olympus wiki!
 * [Countries](Countries)
 * [Cities](Cities)
 
-# Sales
+### Sales
 
 * [Leads](Leads)
 * [Opportunities](Opportunities)
 * [Quotations](Quotations)
 * [Sales Orders](Sales-Orders)
 
-# Procurement
+### Procurement
 
 * [Requests for Quotation](Requests-for-Quotation)
 * [Supplier Quotations](Supplier-Quotations)
 * [Purchase Orders](Purchase-Orders)
 * [Purchase Receipts](Purchase-Receipts)
 
-# Billing
+### Billing
 
 * [Sales Invoices](Sales-Invoices)
-  * [Sales Invoice Items](Sales-Invoices#sales-invoice-item)
-  * [Sales Invoice Payments](Sales-Invoices#sales-invoice-payment)
+  * [Sales Invoice Items](Sales-Invoices###sales-invoice-item)
+  * [Sales Invoice Payments](Sales-Invoices###sales-invoice-payment)
 * [Purchase Invoices](Purchase-Invoices)
-  * [Purchase Invoice Items](Purchase-Invoices#purchase-invoice-item)
-  * [Purchase Invoice Payment Entries](Purchase-Invoices#purchaseinvoicepaymententry)
+  * [Purchase Invoice Items](Purchase-Invoices###purchase-invoice-item)
+  * [Purchase Invoice Payment Entries](Purchase-Invoices###purchaseinvoicepaymententry)
 * [Credit Notes](Credit-Notes)
 * [Debit Notes](Debit-Notes)
 * Reports
@@ -52,13 +52,13 @@ Welcome to the Olympus wiki!
   * [Payment Methods](Payment-Methods)
   * [Sent Methods](Sent-Methods)
 
-# Payments
+### Payments
 
 * [Payment Entries](Payment-Entries)
 * Settings
   * [Payment Directions](Payment-Directions)
 
-# Accounting
+### Accounting
 
 * [Accounts](Accounts)
 * [Journal Entries](Journal-Entries)
@@ -70,7 +70,7 @@ Welcome to the Olympus wiki!
 * Settings
   * [Journal Entry Directions](Journal-Entry-Directions)
 
-# Inventory
+### Inventory
 
 * [Goods Receipts](Goods-Receipts)
 * [Goods Issues](Goods-Issues)
@@ -78,34 +78,34 @@ Welcome to the Olympus wiki!
 * [Goods Transfers](Goods-Transfers)
 * [Stock Entries](Stock-Entries)
 
-# Project
+### Project
 
 * [Projects](Projects)
 * [Tasks](Tasks)
 * [Timesheets](Timesheets)
 * [Project Profitability](Project-Profitability)
 
-# Employee
+### Employee
 
 * [Employees](Employees)
 * [Teams](Teams)
 * [Departments](Departments)
 
-# Payroll
+### Payroll
 
 * [Salaries](Salaries)
-  * [Salary Items](Salaries#salary-item)
+  * [Salary Items](Salaries###salary-item)
 * [Payslips](Payslips)
-  * [Payslip Items](Payslips#payslip-item)
-  * [Payslip Payments](Payslips#payslip-payment)
+  * [Payslip Items](Payslips###payslip-item)
+  * [Payslip Payments](Payslips###payslip-payment)
 * Settings
   * [Salary Item Directions](Salary-Item-Directions)
 
-# Shipping
+### Shipping
 
 * [Delivery Notes](Delivery-Notes)
 * [Waybills](Waybills)
 
-# Settings
+### Settings
 
 * Defaults
