@@ -44,7 +44,7 @@ Welcome to the Olympus wiki!
 ##### [Payment Methods](Payment-Methods)
 ##### [Sent Methods](Sent-Methods)
 ### Payments
-#### [Payments](Payments)
+#### [Payment Entries](Payment-Entries)
 #### Settings
 ##### [Payment Directions](Payment-Directions)
 ### Accounting
@@ -62,6 +62,7 @@ Welcome to the Olympus wiki!
 #### [Goods Issues](Goods-Issues)
 #### [Return Deliveries](Return-Deliveries)
 #### [Goods Transfers](Goods-Transfers)
+#### [Stock Entries](Stock-Entries)
 ### Project
 #### [Projects](Projects)
 #### [Tasks](Tasks)
