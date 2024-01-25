@@ -27,12 +27,14 @@ Welcome to the Olympus wiki!
 * [Opportunities](Opportunities)
 * [Quotations](Quotations)
 * [Sales Orders](Sales-Orders)
+  * [Sales Order Items](Sales-Orders#salesorderitem)
 
 ### Procurement
 
 * [Requests for Quotation](Requests-for-Quotation)
 * [Supplier Quotations](Supplier-Quotations)
 * [Purchase Orders](Purchase-Orders)
+  * [Purchase Order Items](Purchase-Orders#purchaseorderitem)
 * [Purchase Receipts](Purchase-Receipts)
 
 ### Billing
