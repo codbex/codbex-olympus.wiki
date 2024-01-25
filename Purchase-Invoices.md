@@ -44,7 +44,7 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Field            | Type     | Length | Null? | Calc? | Ref? | Description                                                          |
 | ---------------- | -------- | ------ | ----- | ----- | ---- | -------------------------------------------------------------------- |
 | Id               | INTEGER  |        | no    | -     | -    |                                                                      |
-| PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchase-invoice)  |
+| PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchaseinvoice)  |
 | Name             | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                               |
 | Quantity         | DOUBLE   |        | no    | -     | -    |                                                                      |
 | Price            | DOUBLE   |        | no    | -     | -    |                                                                      |
