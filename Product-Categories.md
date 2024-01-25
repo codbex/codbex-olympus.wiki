@@ -1,6 +1,6 @@
-Category is a characteristic of the product that puts it in a group based on similarities
+Product category is a characteristic of the product that puts it in a group based on similarities
 
-### Category
+### ProductCategory
 
 #### Entity Definition
 
