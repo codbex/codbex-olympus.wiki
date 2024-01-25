@@ -1,6 +1,8 @@
 Unit of measure is the way the give quantity of a product.
 
-### Unit of measure
+### UoM
+
+(Unit of Measures)
 
 #### Entity Definition
 
