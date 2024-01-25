@@ -12,5 +12,5 @@ Journal entries keeps the track of the General Ledger
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Date          | DATE     |        | no    | -     | -    | The transaction date                           |
 | Account       | INTEGER  |        | no    | -     | -    | The account reference to [Account](Accounts)   |
-| Direction     | INTEGER  |        | no    | -     | -    | Reference to [Journal Entry Directions](Journal-Entry-Directions) |
+| Direction     | INTEGER  |        | no    | -     | -    | Reference to [Journal Entry Direction](Journal-Entry-Directions#journalentrydirection) |
 | Reference     | INTEGER  |        | no    | -     | -    | Reference via UUID of the source document      |
