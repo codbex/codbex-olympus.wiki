@@ -1,6 +1,6 @@
 Manufacturer produces products that supplier sells.
 
-### User
+### Manufacturer
 
 #### Entity Definition
 
