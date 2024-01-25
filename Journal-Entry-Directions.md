@@ -1,6 +1,6 @@
-Transaction Direction is the way to make easy arithmetic operations on transactions - debit and credit.
+Journal entry direction is the way to make easy arithmetic operations on transactions - debit and credit.
 
-### Transaction Direction
+### JournalEntryDirection
 
 #### Entity Definition
 
