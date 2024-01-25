@@ -1,6 +1,6 @@
 Payment is a document to prove that an amount of money is paid.
 
-### Payment
+### PaymentEntry
 
 #### Entity Definition
 
