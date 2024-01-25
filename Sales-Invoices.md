@@ -34,7 +34,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 
 * Print
 
-### Sales Invoice Item
+### SalesInvoiceItem
 
 #### Entity Definition
 
@@ -44,7 +44,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#sales-invoice)  |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#salesinvoice)   |
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
@@ -61,8 +61,8 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#sales-invoice)  |
-| PaymentEntry  | INTEGER  |        | no    | -     | yes  | Reference to [Payment Entry](Payment-Entries#payment-entry) |
+| SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#salesinvoice)   |
+| PaymentEntry  | INTEGER  |        | no    | -     | yes  | Reference to [Payment Entry](Payment-Entries#paymententry)  |
 | Amount        | DOUBLE   |        | -     | -     | -    | Amount from the payment assigned to this invoice            |
 
 
