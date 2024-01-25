@@ -12,7 +12,7 @@ Product can be an item or service that could be sold or purchased.
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Model         | VARCHAR  | 200    | no    | -     | -    | Name of the product                            |
 | Company       | INTEGER  |        | no    | -     | yes  | Which company is the product related to        |
-| Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in [Product Category](Product -Categories#productcategory)               |
+| Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in [Product Category](Product-Categories#productcategory)               |
 | SKU           | VARCHAR  | 64     | -     | -     | -    |                                                |
 | UPC           | VARCHAR  | 20     | -     | -     | -    |                                                |
 | EAN           | VARCHAR  | 20     | -     | -     | -    |                                                |
