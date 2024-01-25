@@ -20,7 +20,7 @@
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
 | VAT           | VARCHAR  | 20     | -     | -     | -    | VAT identification number                      |
 
-### Bank Accounts
+### BankAccount
 
 #### Entity Definition
 
