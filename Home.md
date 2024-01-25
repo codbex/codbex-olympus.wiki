@@ -56,7 +56,7 @@ Welcome to the Olympus wiki!
 ##### [Financial Journals](Financial-Journals)
 ##### [Other Journals](Other-Journals)
 #### Settings
-##### [Transaction Directions](Transaction-Directions)
+##### [Journal Entry Directions](Journal-Entry-Directions)
 ### Inventory
 #### [Goods Receipts](Goods-Receipts)
 #### [Goods Issues](Goods-Issues)
