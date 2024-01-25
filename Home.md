@@ -49,7 +49,7 @@ Welcome to the Olympus wiki!
 ##### [Payment Directions](Payment-Directions)
 ### Accounting
 #### [Accounts](Accounts)
-#### [Transactions](Transactions)
+#### [Journal Entries](Journal-Entries)
 #### Reports
 ##### [Sales Journals](Sales-Journals)
 ##### [Purchase Journals](Purchase-Journals)
