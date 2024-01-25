@@ -1,6 +1,6 @@
 Delivery Note is a document about shipping details of an order. 
 
-### Purchase Invoice
+### DeliveryNote
 
 #### Entity Definition
 
@@ -32,7 +32,7 @@ Delivery Note is a document about shipping details of an order.
 
 * Print
 
-### Delivery Note Item
+### DeliveryNoteItem
 
 #### Entity Definition
 
@@ -42,7 +42,7 @@ Delivery Note is a document about shipping details of an order.
 | Field            | Type     | Length | Null? | Calc? | Ref? | Description                                                          |
 | ---------------- | -------- | ------ | ----- | ----- | ---- | -------------------------------------------------------------------- |
 | Id               | INTEGER  |        | no    | -     | -    |                                                                      |
-| Delivery Note    | INTEGER  |        | no    | -     | yes  | Reference to [Delivery Note](Delivery-Notes#delivery-notes)          |
+| Delivery Note    | INTEGER  |        | no    | -     | yes  | Reference to [Delivery Note](Delivery-Notes#deliverynotes)           |
 | Name             | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                               |
 | Quantity         | DOUBLE   |        | no    | -     | -    |                                                                      |
 | Price            | DOUBLE   |        | no    | -     | -    |                                                                      |
