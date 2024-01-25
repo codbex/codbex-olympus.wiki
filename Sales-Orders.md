@@ -1,6 +1,6 @@
-Sale Order confirms the sale of goods or services, once it is done, an invoice can be created.
+Sales Order confirms the sale of goods or services, once it is done, an invoice can be created.
 
-### Sale Order
+### SalesOrder
 
 #### Entity Definition
 
@@ -32,7 +32,7 @@ Sale Order confirms the sale of goods or services, once it is done, an invoice c
 * Generate Invoice
 
 
-### Sales Order Item
+### SalesOrderItem
 
 #### Entity Definition
 
@@ -42,7 +42,7 @@ Sale Order confirms the sale of goods or services, once it is done, an invoice c
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| Sales Order   | INTEGER  |        | no    | -     | yes  | Reference to [Sales Order](Sales-Orders#sales-order)        |
+| Sales Order   | INTEGER  |        | no    | -     | yes  | Reference to [Sales Order](Sales-Orders#salesorder)         |
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | UoM           | INTEGER  |        | no    | -     | -    | Reference to [UoM](UoM#UoM)                                 |
