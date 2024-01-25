@@ -1,6 +1,6 @@
 Payment Method is the way one makes a payment.
 
-### Payment Method
+### PaymentMethod
 
 #### Entity Definition
 
