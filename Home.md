@@ -13,7 +13,7 @@ Welcome to the Olympus wiki!
 * [Product Attributes](Product-Attributes)
 * [Manufacturers](Manufacturers)
 * [Companies](Companies)
-  * [Bank Accounts](Companies###bank-accounts)
+  * [Bank Accounts](Companies#bankaccount)
 * [UoM](UoM)
 * [Dimensions](Dimensions)
 * [Currencies](Currencies)
@@ -38,11 +38,11 @@ Welcome to the Olympus wiki!
 ### Billing
 
 * [Sales Invoices](Sales-Invoices)
-  * [Sales Invoice Items](Sales-Invoices###sales-invoice-item)
-  * [Sales Invoice Payments](Sales-Invoices###sales-invoice-payment)
+  * [Sales Invoice Items](Sales-Invoices#salesinvoiceitem)
+  * [Sales Invoice Payments](Sales-Invoices#salesinvoicepaymententry)
 * [Purchase Invoices](Purchase-Invoices)
-  * [Purchase Invoice Items](Purchase-Invoices###purchase-invoice-item)
-  * [Purchase Invoice Payment Entries](Purchase-Invoices###purchaseinvoicepaymententry)
+  * [Purchase Invoice Items](Purchase-Invoices#purchaseinvoiceitem)
+  * [Purchase Invoice Payment Entries](Purchase-Invoices#purchaseinvoicepaymententry)
 * [Credit Notes](Credit-Notes)
 * [Debit Notes](Debit-Notes)
 * Reports
@@ -94,10 +94,10 @@ Welcome to the Olympus wiki!
 ### Payroll
 
 * [Salaries](Salaries)
-  * [Salary Items](Salaries###salary-item)
+  * [Salary Items](Salaries#salaryitem)
 * [Payslips](Payslips)
-  * [Payslip Items](Payslips###payslip-item)
-  * [Payslip Payments](Payslips###payslip-payment)
+  * [Payslip Items](Payslips###payslipitem)
+  * [Payslip Payment Entries](Payslips###payslippaymententry)
 * Settings
   * [Salary Item Directions](Salary-Item-Directions)
 
