@@ -1,6 +1,6 @@
 Purchase Order is the official offer documenting the exact requirement of the buyer, upon which an invoice can be created.
 
-### Purchase Order
+### PurchaseOrder
 
 #### Entity Definition
 
@@ -28,7 +28,7 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | UUID          | VARCHAR  | 36     | no    | -     | -    |                                                |
 
 
-### Purchase Order Item
+### PurchaseOrderItem
 
 #### Entity Definition
 
@@ -38,7 +38,7 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| Purchase Order| INTEGER  |        | no    | -     | yes  |Reference to [Purchase Order](Purchase-Orders#purchase-order)|
+| Purchase Order| INTEGER  |        | no    | -     | yes  | Reference to [Purchase Order](Purchase-Orders#purchaseorder)|
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | UoM           | INTEGER  |        | no    | -     | -    | Reference to [UoM](UoM#UoM)                                 |
