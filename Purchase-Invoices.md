@@ -1,6 +1,6 @@
 Purchase Invoice is a document that a person or company receives when they buy something, giving details of price, payment conditions, etc. 
 
-### Purchase Invoice
+### PurchaseInvoice
 
 #### Entity Definition
 
@@ -34,7 +34,7 @@ Purchase Invoice is a document that a person or company receives when they buy s
 
 * Print
 
-### Purchase Invoice Item
+### PurchaseInvoiceItem
 
 #### Entity Definition
 
@@ -51,7 +51,7 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | VAT              | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                          |
 | Amount           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                                     |
 
-### Purchase Invoice Payment
+### PurchaseInvoicePaymentEntry
 
 #### Entity Definition
 
@@ -61,6 +61,6 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Field            | Type     | Length | Null? | Calc? | Ref? | Description                                                          |
 | ---------------- | -------- | ------ | ----- | ----- | ---- | -------------------------------------------------------------------- |
 | Id               | INTEGER  |        | no    | -     | -    |                                                                      |
-| PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchase-invoice)  |
-| Payment          | INTEGER  |        | no    | -     | yes  | Reference to [Payment](Payments#payment)                             |
+| PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchaseinvoice)  |
+| PaymentEntry     | INTEGER  |        | no    | -     | yes  | Reference to [Payments Entry](Payment-Entries#paymententry)                             |
 | Amount           | DOUBLE   |        | -     | -     | -    | Amount from the payment assigned to this invoice                     |
