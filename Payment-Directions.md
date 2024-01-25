@@ -1,6 +1,6 @@
 Payment Direction is the way to make easy arithmetic operations on payments - incoming and outgoing.
 
-### Payment Direction
+### PaymentDirection
 
 #### Entity Definition
 
