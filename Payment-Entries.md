@@ -1,4 +1,4 @@
-Payment is a document to prove that an amount of money is paid.
+Payment Entry is the record to prove that an amount of money is paid.
 
 ### PaymentEntry
 
