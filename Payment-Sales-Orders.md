@@ -1,5 +1,7 @@
 Payment by Sales Order is a document to prove that an amount of money is paid by a given Sales Order.
 
+Once Sales Invoice is issued then only the link to the corresponding payment entry is established via [Sales Invoice Payment Entry](Sales-Invoices#salesinvoicepaymententry).
+
 ### PaymentSalesOrder
 
 #### Entity Definition
@@ -27,7 +29,11 @@ Payment by Sales Order is a document to prove that an amount of money is paid by
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | VARCHAR  | 36     | no    | -     | -    | Reference via UUID of the source document      |
 
-#### Custom Actions
+#### Actions
 
 * Print
 * Reconcile
+
+#### Triggers
+
+* PaymentEntry is to be created
