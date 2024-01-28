@@ -17,9 +17,6 @@ Payment by Purchase Invoice is a document to prove that an amount of money is pa
 | Currency         | INTEGER  |        | no    | -     | yes  | Reference to [Currency](Currencies)            |
 | Reason           | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Description      | VARCHAR  | 100    | -     | -     | -    |                                                |
-| Direction        | INTEGER  |        | no    | -     | yes  | Reference to [Payment Direction](Payment-Directions) |
-| Status           | INTEGER  |        | no    | -     | yes  | Reference to [Payment Status](Payment-Statuses) |
-| Type             | INTEGER  |        | no    | -     | yes  | Reference to [Payment Type](Payment-Types)     |
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | VARCHAR  | 36     | no    | -     | -    | Reference via UUID of the source document      |
 
