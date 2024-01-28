@@ -56,6 +56,11 @@ Welcome to the Olympus wiki!
 
 ### Payments
 
+* [Payment Sales Invoices](Payment-Sales-Invoices)
+* [Payment Purchase Invoices](Payment-Purchase-Invoices)
+* [Payment Sales Orders](Payment-Sales-Orders)
+* [Payment Purchase Orders](Payment-Purchase-Orders)
+* [Payment Employees](Payment-Employees)
 * [Payment Entries](Payment-Entries)
 * Settings
   * [Payment Directions](Payment-Directions)
@@ -75,10 +80,10 @@ Welcome to the Olympus wiki!
 
 ### Inventory
 
-* [Goods Receipts](Goods-Receipts)
-* [Goods Issues](Goods-Issues)
-* [Return Deliveries](Return-Deliveries)
-* [Goods Transfers](Goods-Transfers)
+* [Stock Receipts](Stock-Receipts)
+* [Stock Issues](Stock-Issues)
+* [Stock Returns](Stock-Returns)
+* [Stock Transfers](Stock-Transfers)
 * [Stock Entries](Stock-Entries)
 
 ### Project
