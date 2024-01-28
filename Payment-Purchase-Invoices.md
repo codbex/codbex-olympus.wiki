@@ -18,7 +18,6 @@ Payment by Purchase Invoice is a document to prove that an amount of money is pa
 | Reason           | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Description      | VARCHAR  | 100    | -     | -     | -    |                                                |
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
-| Reference        | VARCHAR  | 36     | no    | -     | -    | Reference via UUID of the source document      |
 
 #### Actions
 
