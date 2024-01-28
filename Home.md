@@ -59,6 +59,7 @@ Welcome to the Olympus wiki!
 * [Payment Entries](Payment-Entries)
 * Settings
   * [Payment Directions](Payment-Directions)
+  * [Payment Statuses](Payment-Statuses)
 
 ### Accounting
 
