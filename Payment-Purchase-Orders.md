@@ -1,5 +1,7 @@
 Payment by Purchase Order is a document to prove that an amount of money is paid by a given Purchase Order.
 
+Once Purchase Invoice is issued then only the link to the corresponding payment entry is established via [Purchase Invoice Payment Entry](Purchase-Invoices#purchaseinvoicepaymententry).
+
 ### PaymentPurchaseOrder
 
 #### Entity Definition
@@ -27,7 +29,11 @@ Payment by Purchase Order is a document to prove that an amount of money is paid
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | VARCHAR  | 36     | no    | -     | -    | Reference via UUID of the source document      |
 
-#### Custom Actions
+#### Actions
 
 * Print
 * Reconcile
+
+#### Triggers
+
+* PaymentEntry is to be created
