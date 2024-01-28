@@ -27,7 +27,12 @@ Payment by Sales Invoice is a document to prove that an amount of money is paid 
 | UUID             | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference        | VARCHAR  | 36     | no    | -     | -    | Reference via UUID of the source document      |
 
-#### Custom Actions
+#### Actions
 
 * Print
 * Reconcile
+
+#### Triggers
+
+* PaymentEntry is to be created
+* SalesInvoicePaymentEntry is to be created
