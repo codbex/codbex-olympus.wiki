@@ -1,6 +1,6 @@
 Payment by Sales Invoice is a document to prove that an amount of money is paid by a given Sales Invoice.
 
-### PaymentEntry
+### PaymentSalesInvoice
 
 #### Entity Definition
 
