@@ -96,6 +96,7 @@ Welcome to the Olympus wiki!
 ### Employee
 
 * [Employees](Employees)
+  * [Employee Payments](Employees#employeepaymententry)
 * [Teams](Teams)
 * [Departments](Departments)
 
