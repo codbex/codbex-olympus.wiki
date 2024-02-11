@@ -2,10 +2,11 @@ Supplier is a person/company who sells goods or a service
 
 ### Supplier
 
-#### Entity Definition
+**Entity Definition**
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-partners
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
@@ -19,7 +20,22 @@ Supplier is a person/company who sells goods or a service
 | City          | INTEGER  |        | -     | -     | yes  | Reference to [Cities](Cities)                  |
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
 | IBAN          | VARCHAR  | 34     | -     | -     | -    | Bank account number                            |
-| VAT           | VARCHAR  | 20     | -     | -     | -    | VAT identification number                      |
+| TIN           | VARCHAR  | 20     | -     | -     | -    | Tax identification number                      |
+
+### SupplierNote
+
+**Entity Definition**
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+* Module: https://github.com/codbex/codbex-partners
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| Supplier      | INTEGER  |        | no    | -     | yes  | Reference to [Supplier](Suppliers#supplier)                 |
+| Note          | VARCHAR  | 5000   | no    | -     | -    | Free text                                                   |
+
 
 
 
