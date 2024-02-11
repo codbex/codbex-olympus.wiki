@@ -28,6 +28,7 @@
 
 * Entity Type: `Dependent Entity`
 * Layout Type: `Manage Details Entities`
+* Module: not yet available
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
