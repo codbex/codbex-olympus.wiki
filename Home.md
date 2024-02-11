@@ -85,6 +85,7 @@ Welcome to the Olympus wiki!
 * [Stock Returns](Stock-Returns)
 * [Stock Transfers](Stock-Transfers)
 * [Stock Entries](Stock-Entries)
+* [Store](Store)
 
 ### Project
 
