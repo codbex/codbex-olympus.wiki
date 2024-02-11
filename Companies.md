@@ -11,7 +11,7 @@
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 100    | no    | -     | -    | Name of the company or the branch              |
-| Manager       | INTEGER  |        | -     | -     | yes  | Reference to [Employee](Employees)             |
+| Manager       | VARCHAR  | 100    | -     | -     | -    | Name of the legally responsible person         |
 | Email         | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Phone         | VARCHAR  | 20     | -     | -     | -    |                                                |
 | Address       | VARCHAR  | 200    | -     | -     | -    |                                                |
