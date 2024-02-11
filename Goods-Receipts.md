@@ -12,7 +12,6 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Number        | VARCHAR  | 20     | no    | -     | -    |                                                |
 | Date          | DATE     |        | no    | -     | -    |                                                |
-| Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
 | Store         | INTEGER  |        | -     | -     | yes  | Reference to [Stores](Stores)                  |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
