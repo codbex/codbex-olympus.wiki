@@ -2,7 +2,7 @@
 
 ### Company
 
-#### Entity Definition
+**Entity Definition**
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
@@ -24,7 +24,7 @@
 
 ### BankAccount
 
-#### Entity Definition
+**Entity Definition**
 
 * Entity Type: `Dependent Entity`
 * Layout Type: `Manage Details Entities`
