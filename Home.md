@@ -80,8 +80,8 @@ Welcome to the Olympus wiki!
 
 ### Inventory
 
-* [Stock Receipts](Stock-Receipts)
-* [Stock Issues](Stock-Issues)
+* [Goods Receipts](Goods-Receipts)
+* [Goods Issues](Goods-Issues)
 * [Stock Returns](Stock-Returns)
 * [Stock Transfers](Stock-Transfers)
 * [Stock Entries](Stock-Entries)
