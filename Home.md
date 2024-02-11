@@ -84,7 +84,7 @@ Welcome to the Olympus wiki!
 * [Goods Issues](Goods-Issues)
 * [Stock Returns](Stock-Returns)
 * [Stock Transfers](Stock-Transfers)
-* [Stock Entries](Stock-Entries)
+* [Stock Records](Stock-Records)
 * [Store](Store)
 
 ### Project
