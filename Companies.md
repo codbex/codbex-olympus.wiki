@@ -1,5 +1,3 @@
-
-
 ### Company
 
 **Entity Definition**
