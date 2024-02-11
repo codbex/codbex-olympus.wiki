@@ -19,8 +19,8 @@ Supplier is a person/company who sells goods or a service
 | PostCode      | VARCHAR  | 20     | -     | -     | -    |                                                |
 | City          | INTEGER  |        | -     | -     | yes  | Reference to [Cities](Cities)                  |
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
-| IBAN          | VARCHAR  | 34     | -     | -     | -    | Bank account number                            |
 | TIN           | VARCHAR  | 20     | -     | -     | -    | Tax identification number                      |
+| IBAN          | VARCHAR  | 34     | -     | -     | -    | Bank account number                            |
 
 ### SupplierNote
 
