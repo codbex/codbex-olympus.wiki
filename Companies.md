@@ -33,3 +33,4 @@
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
 | Company       | INTEGER  |        | no    | -     | yes  | Reference to [Companies](Companies#company)                 |
 | IBAN          | VARCHAR  | 22     | no    | -     | -    | IBAN of the bank account                                    |
+| Currency      | INTEGER  |        | no    | -     | yes  | Reference to [Currencies](Currencies#currency)              |
