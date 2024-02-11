@@ -1,4 +1,4 @@
-Customer is a person who buys goods or a service
+Customer is a person who buys goods or a services
 
 ### Customer
 
