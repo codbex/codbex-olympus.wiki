@@ -18,7 +18,8 @@
 | PostCode      | VARCHAR  | 20     | -     | -     | -    |                                                |
 | City          | INTEGER  |        | -     | -     | yes  | Reference to [Cities](Cities)                  |
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
-| VAT           | VARCHAR  | 20     | -     | -     | -    | VAT identification number                      |
+| TIN           | VARCHAR  | 20     | -     | -     | -    | Tax identification number                      |
+| IBAN          | VARCHAR  | 22     | no    | -     | -    | IBAN of the bank account (default)             |
 
 ### BankAccount
 
