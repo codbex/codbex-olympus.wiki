@@ -21,8 +21,8 @@ Product can be an item or service that could be sold or purchased.
 | MPN           | VARCHAR  | 20     | -     | -     | -    |                                                |
 | Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the [Manufacturer](Manufacturers#manufacturer)|
 | Location      | VARCHAR  | 20     | -     | -     | -    |                                                |
-| Quantity      | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)|
-| UoM           | INTEGER  |        | -     | -     | -    |                                                |
+| Quantity      | INTEGER  |        | -     | -     | -    |                                                |
+| UoM           | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)                |
 | Image         | VARCHAR  | 225    | -     | -     | -    |                                                |
 | Shipping      | TINYINT  | 1      | -     | -     | -    |                                                |
 | Price         | DECIMAL  | 4      | no    | -     | -    |                                                |
