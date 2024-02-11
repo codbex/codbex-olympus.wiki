@@ -2,10 +2,11 @@ Customer is a person who buys goods or a service
 
 ### Customer
 
-#### Entity Definition
+**Entity Definition**
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-partners
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
@@ -19,8 +20,20 @@ Customer is a person who buys goods or a service
 | City          | INTEGER  |        | -     | -     | yes  | Reference to [Cities](Cities)                  |
 | Country       | INTEGER  |        | -     | -     | yes  | Reference to [Countries](Countries)            |
 | IBAN          | VARCHAR  | 34     | -     | -     | -    | Bank account number                            |
-| VAT           | VARCHAR  | 20     | -     | -     | -    | VAT identification number                      |
+| TIN           | VARCHAR  | 20     | -     | -     | -    | Tax identification number                      |
 
+### CustomerNote
 
+**Entity Definition**
+
+* Entity Type: `Dependent Entity`
+* Layout Type: `Manage Details Entities`
+* Module: https://github.com/codbex/codbex-partners
+
+| Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
+| ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
+| Id            | INTEGER  |        | no    | -     | -    |                                                             |
+| Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers#customer)                 |
+| Note          | VARCHAR  | 5000   | no    | -     | -    | Free text                                                   |
 
 
