@@ -10,10 +10,12 @@ Product can be an item or service that could be sold or purchased.
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the product                            |
-| Model         | VARCHAR  | 200    | no    | -     | -    | Model of the product                            |
+| Name          | VARCHAR  | 500    | no    | -     | -    | Name of the product                            |
+| Model         | VARCHAR  | 200    | no    | -     | -    | Model of the product                           |
 | Company       | INTEGER  |        | no    | -     | yes  | Which company is the product related to        |
+| Type          | INTEGER  |        | no    | -     | yes  | Reference to [Product Type](Products#product-type)  |
 | Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in [Product Category](Product-Categories#productcategory)               |
+| BaseUnit      | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)                |
 | SKU           | VARCHAR  | 64     | -     | -     | -    |                                                |
 | UPC           | VARCHAR  | 20     | -     | -     | -    |                                                |
 | EAN           | VARCHAR  | 20     | -     | -     | -    |                                                |
@@ -23,7 +25,6 @@ Product can be an item or service that could be sold or purchased.
 | Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the [Manufacturer](Manufacturers#manufacturer)|
 | Location      | VARCHAR  | 20     | -     | -     | -    |                                                |
 | Quantity      | INTEGER  |        | -     | -     | -    |                                                |
-| UoM           | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)                |
 | Image         | VARCHAR  | 225    | -     | -     | -    |                                                |
 | Shipping      | TINYINT  | 1      | -     | -     | -    |                                                |
 | Price         | DECIMAL  | 4      | no    | -     | -    |                                                |
