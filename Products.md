@@ -11,20 +11,20 @@ Product can be an item or service that could be sold or purchased.
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 500    | no    | -     | -    | Name of the product                            |
-| Model         | VARCHAR  | 200    | no    | -     | -    | Model of the product                           |
-| Company       | INTEGER  |        | no    | -     | yes  | Which company is the product related to        |
 | Type          | INTEGER  |        | no    | -     | yes  | Reference to [Product Type](Products#product-type)  |
-| Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in [Product Category](Product-Categories#productcategory)               |
+| Category      | INTEGER  |        | no    | -     | yes  | Which category is the product in [Products](Products#product-category) |
 | BaseUnit      | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)                |
-| SKU           | VARCHAR  | 64     | -     | -     | -    |                                                |
-| UPC           | VARCHAR  | 20     | -     | -     | -    |                                                |
-| EAN           | VARCHAR  | 20     | -     | -     | -    |                                                |
-| Jan           | VARCHAR  | 20     | -     | -     | -    |                                                |
-| ISBN          | VARCHAR  | 20     | -     | -     | -    |                                                |
-| MPN           | VARCHAR  | 20     | -     | -     | -    |                                                |
+| Model         | VARCHAR  | 200    | no    | -     | -    | Model of the product                           |
+| Company       | INTEGER  |        | no    | -     | yes  | Reference to the [Companies](Companies#company) |
+| SKU           | VARCHAR  | 64     | -     | -     | -    | Stock Keeping Units                            |
+| UPC           | VARCHAR  | 20     | -     | -     | -    | Universal Product Code                         |
+| EAN           | VARCHAR  | 20     | -     | -     | -    | European Article Number                        |
+| JAN           | VARCHAR  | 20     | -     | -     | -    | Japanese Article Numbering (EAN-13)            |
+| ISBN          | VARCHAR  | 20     | -     | -     | -    | International Standard Book Number             |
+| MPN           | VARCHAR  | 40     | -     | -     | -    | Manufacturer Part Number                       |
 | Manufacturer  | INTEGER  |        | -     | -     | -    | Reference to the [Manufacturer](Manufacturers#manufacturer)|
 | Location      | VARCHAR  | 20     | -     | -     | -    |                                                |
-| Quantity      | INTEGER  |        | -     | -     | -    |                                                |
+| Quantity      | DECIMAL  |        | -     | -     | -    |                                                |
 | Image         | VARCHAR  | 225    | -     | -     | -    |                                                |
 | Shipping      | TINYINT  | 1      | -     | -     | -    |                                                |
 | Price         | DECIMAL  | 4      | no    | -     | -    |                                                |
