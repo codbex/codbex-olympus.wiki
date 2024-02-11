@@ -10,8 +10,8 @@
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
-| Name          | VARCHAR  | 200    | no    | -     | -    | Name of the company or the branch              |
-| Responsible   | VARCHAR  | 200    | -     | -     | -    | Name of the legally responsible person         |
+| Name          | VARCHAR  | 100    | no    | -     | -    | Name of the company or the branch              |
+| Manager       | INTEGER  |        | -     | -     | yes  | Reference to [Employee](Employees)             |
 | Email         | VARCHAR  | 100    | -     | -     | -    |                                                |
 | Phone         | VARCHAR  | 20     | -     | -     | -    |                                                |
 | Address       | VARCHAR  | 200    | -     | -     | -    |                                                |
