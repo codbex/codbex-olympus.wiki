@@ -6,6 +6,7 @@
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-companies
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
