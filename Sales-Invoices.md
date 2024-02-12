@@ -14,12 +14,13 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Due           | DATE     |        | -     | -     | -    |                                                |
 | Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
-| Amount        | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Amount)                   |
+| Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Amount * %VAT)            |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount + VAT - %Discount + %Taxes              |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
+| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
+| Total         | DOUBLE   |        | -     | yes   | -    | Gross - %Discount + %Taxes                     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
@@ -48,8 +49,9 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
-| VAT           | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                 |
-| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| VAT           | DOUBLE   |        | -     | -     | -    |                                                             |
+| Gross         | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                   |
 
 ### SalesInvoicePaymentEntry
 
