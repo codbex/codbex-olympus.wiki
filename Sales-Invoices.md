@@ -16,10 +16,10 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
 | Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
-| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT) - %Discount          |
 | Total         | DOUBLE   |        | -     | yes   | -    | Gross - %Discount + %Taxes                     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
