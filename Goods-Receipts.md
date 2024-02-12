@@ -14,7 +14,12 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Store         | INTEGER  |        | -     | -     | yes  | Reference to [Stores](Stores)                  |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
-| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
+| Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
+| Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
+| Total         | DOUBLE   |        | -     | yes   | -    | Gross + VAT                                    |
+| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Total                |
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the PurchaseOrder        |
 
@@ -32,12 +37,14 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                             |
-| GoodsReceipt  | INTEGER  |        | no    | -     | yes  | Reference to [Goods Receipt](GoodsReceipt#goodsreceipt)     |
+| GoodsReceipt  | INTEGER  |        | no    | -     | yes  | Reference to [Goods Receipt](Goods-Receipts#goodsreceipt)   |
 | Product       | VARCHAR  | 2000   | no    | -     | -    | Reference to [Product](Prodcuts#product)                    |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | UoM           | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)                             |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
+| Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 | VAT           | DOUBLE   |        | -     | -     | -    |                                                             |
-| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| Gross         | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                   |
+
 
 
