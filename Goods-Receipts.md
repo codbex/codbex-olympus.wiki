@@ -19,7 +19,7 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
 | VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
 | Total         | DOUBLE   |        | -     | yes   | -    | Gross + VAT                                    |
-| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Total                |
+| Name          | VARCHAR  | 200    | -     | yes   | -    | Supplier.Name/Number/Date/Total                |
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the PurchaseOrder        |
 
