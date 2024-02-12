@@ -27,7 +27,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
 | Document      | VARCHAR  | 200    | -     | -     | -    | Link to the scanned copy of the document       |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
-| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
+| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Total                |
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the SalesOrder/WorkOrder |
 
