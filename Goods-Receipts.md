@@ -2,7 +2,7 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 
 ### GoodsReceipt
 
-#### Entity Definition
+**Entity Definition**
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Master Entities`
@@ -23,13 +23,13 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
 | Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the PurchaseOrder        |
 
-#### Custom Actions
+**Custom Actions**
 
 * Print
 
 ### GoodsReceiptItem
 
-#### Entity Definition
+**Entity Definition**
 
 * Entity Type: `Dependent Entity`
 * Layout Type: `Manage Details Entities`
