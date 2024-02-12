@@ -11,4 +11,4 @@ Team is a group of employees which work on the same project or task.
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 200    | no    | -     | -    | Name or reference of the team                  |
-| Company       | INTEGER  | 200    | no    | -     | yes  | Reference to [Company](Companies#companies)    |
+| Company       | INTEGER  |        | no    | -     | yes  | Reference to [Company](Companies#companies)    |
