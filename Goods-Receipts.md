@@ -37,7 +37,7 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | UoM           | INTEGER  |        | -     | -     | -    | Reference to the [UoM](UoM#UoM)                             |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
-| VAT           | INTEGER  |        | -     | -     | yes  | Reference to [VAT](VAT#vat)                                 |
+| VAT           | DOUBLE   |        | -     | -     | -    |                                                             |
 | Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 
 
