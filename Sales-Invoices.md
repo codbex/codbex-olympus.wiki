@@ -25,6 +25,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
 | Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
+| Operator      | INTEGER  |        | -     | -     | yes  | Reference to [Employees](Employees)            |
 | Document      | VARCHAR  | 200    | -     | -     | -    | Link to the scanned copy of the document       |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Total                |
