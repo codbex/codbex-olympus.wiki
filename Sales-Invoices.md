@@ -48,6 +48,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | SalesInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Sales Invoice](Sales-Invoices#salesinvoice)   |
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
+| UoM           | INTEGER  |        | no    | -     | yes  | Reference to [UoM](UoM)                                     |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
 | Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
 | VAT           | DOUBLE   |        | -     | -     | -    |                                                             |
