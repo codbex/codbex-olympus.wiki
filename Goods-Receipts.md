@@ -14,8 +14,8 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Store         | INTEGER  |        | -     | -     | yes  | Reference to [Stores](Stores)                  |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
-| Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
 | Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
 | VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
 | Name          | VARCHAR  | 200    | -     | yes   | -    | Supplier.Name/Number/Date/Total                |
