@@ -6,6 +6,7 @@ A Goods Receipt Note (GRN) is a document used in the purchasing and inventory ma
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Master Entities`
+* Module: https://github.com/codbex/codbex-inventory
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
