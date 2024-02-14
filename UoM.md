@@ -14,7 +14,7 @@ Unit of measure is the way the give quantity of a product.
 | Id            | INTEGER  |        | no    | -     | -    |                                                |
 | Name          | VARCHAR  | 200    | no    | -     | -    |                                                |
 | Unit          | VARCHAR  | 20     | no    | -     | -    |                                                |
-| Dimension     | INTEGER  |        | no    | -     | -    |                                                |
+| Dimension     | INTEGER  |        | no    | -     | yes  | Reference to [Dimension](Dimensions)           |
 | Numerator     | INTEGER  |        | no    | -     | -    |                                                |
 | Denominator   | INTEGER  |        | no    | -     | -    |                                                |
 | Rounding      | INTEGER  |        | no    | -     | -    |                                                |
