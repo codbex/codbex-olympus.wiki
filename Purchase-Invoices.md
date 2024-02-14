@@ -14,12 +14,13 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Due           | DATE     |        | -     | -     | -    |                                                |
 | Supplier      | INTEGER  |        | no    | -     | yes  | Reference to [Suppliers](Suppliers)            |
-| Amount        | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Amount)                |
+| Net           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Net)                   |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
+| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Gross)                 |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Amount * %VAT)         |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount + VAT - %Discount + %Taxes              |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Net * %VAT)            |
+| Total         | DOUBLE   |        | -     | yes   | -    | (Gross - Gross * %Discount) + %Taxes + VAT     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
