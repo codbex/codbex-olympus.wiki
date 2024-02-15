@@ -46,12 +46,13 @@ Purchase Invoice is a document that a person or company receives when they buy s
 | ---------------- | -------- | ------ | ----- | ----- | ---- | -------------------------------------------------------------------- |
 | Id               | INTEGER  |        | no    | -     | -    |                                                                      |
 | PurchaseInvoice  | INTEGER  |        | no    | -     | yes  | Reference to [Purchase Invoice](Purchase-Invoices#purchaseinvoice)   |
-| Product          | INTEGER  |        | no    | -     | yes  | Reference to [Products](Products)                                    |
 | Name             | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                               |
 | Quantity         | DOUBLE   |        | no    | -     | -    |                                                                      |
+| UoM              | INTEGER  |        | no    | -     | yes  | Reference to [UoM](UoM)                                              |
 | Price            | DOUBLE   |        | no    | -     | -    |                                                                      |
-| VAT              | INTEGER  |        | -     | -     | yes  | Net * 0.2(depends of the country, for now 20% VAT                    |
-| Amount           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                                     |
+| Net              | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                                     |
+| VAT              | DOUBLE   |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT                    |
+| Gross            | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                            |
 
 ### PurchaseInvoicePaymentEntry
 
