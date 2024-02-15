@@ -52,7 +52,7 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | UoM           | INTEGER  |        | no    | -     | yes  | Reference to [UoM](UoM)                                     |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
 | Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
-| VAT           | DOUBLE   |        | -     | -     | -    |                                                             |
+| VAT           | DOUBLE   |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT           |
 | Gross         | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                   |
 
 ### SalesInvoicePaymentEntry
