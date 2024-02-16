@@ -22,8 +22,8 @@ Sales Invoice is a document sent to a customer with a list of products or servic
 | VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT) - %Discount          |
 | Total         | DOUBLE   |        | -     | yes   | -    | Gross - (Gross * Discount / 100) + (Gross * Taxes / 100) + VAT     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
-| PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
-| SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
+| PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
+| SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
 | Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
 | Operator      | INTEGER  |        | -     | -     | yes  | Reference to [Employees](Employees)            |
 | Document      | VARCHAR  | 200    | -     | -     | -    | Link to the scanned copy of the document       |
