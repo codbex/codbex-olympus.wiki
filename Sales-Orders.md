@@ -14,18 +14,23 @@ Sales Order confirms the sale of goods or services, once it is done, an invoice 
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Due           | DATE     |        | -     | -     | -    |                                                |
 | Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
-| Amount        | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Amount)                   |
+| Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT)                      |
+| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
 | Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
 | Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| Total         | DOUBLE   |        | -     | yes   | -    | Amount - %Discount + VAT + %Taxes              |
+| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT) - %Discount          |
+| Total         | DOUBLE   |        | -     | yes   | -    | Gross - (Gross * Discount / 100) + (Gross * Taxes / 100) + VAT     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
-| PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Payment Method](Payment-Methods) |
-| SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Sent Method](Sent-Methods)       |
+| PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
+| SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
+| Status        | INTEGER  |        | -     | -     | yes  | Reference to [Invoice Status](Invoice-Status)  |
+| Operator      | INTEGER  |        | -     | -     | yes  | Reference to [Employees](Employees)            |
+| Document      | VARCHAR  | 200    | -     | -     | -    | Link to the scanned copy of the document       |
 | Company       | INTEGER  |        | -     | -     | yes  | Reference to [Companies](Companies)            |
-| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Amount               |
-| UUID          | VARCHAR  | 36     | no    | -     | -    |                                                |
+| Name          | VARCHAR  | 200    | -     | yes   | -    | Customer.Name/Number/Date/Total                |
+| UUID          | VARCHAR  | 36     | -     | yes   | -    | Random UUID generated                          |
+| Reference     | VARCHAR  | 36     | -     | -     | -    | Reference via UUID to the SalesOrder/WorkOrder |
 
 #### Custom Actions
 
@@ -45,8 +50,10 @@ Sales Order confirms the sale of goods or services, once it is done, an invoice 
 | Sales Order   | INTEGER  |        | no    | -     | yes  | Reference to [Sales Order](Sales-Orders#salesorder)         |
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
-| UoM           | INTEGER  |        | no    | -     | -    | Reference to [UoM](UoM#UoM)                                 |
+| UoM           | INTEGER  |        | no    | -     | yes  | Reference to [UoM](UoM)                                     |
 | Price         | DOUBLE   |        | no    | -     | -    |                                                             |
-| Amount        | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
+| VAT           | DOUBLE   |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT           |
+| Gross         | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                   |
 
 
