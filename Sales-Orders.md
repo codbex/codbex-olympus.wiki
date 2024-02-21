@@ -14,13 +14,13 @@ Sales Order confirms the sale of goods or services, once it is done, an invoice 
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Due           | DATE     |        | -     | -     | -    |                                                |
 | Customer      | INTEGER  |        | no    | -     | yes  | Reference to [Customer](Customers)             |
-| Net           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
+| Net           | DECMIAL  |        | -     | yes   | -    | SUM(SalesInvoiceItem.Net)                      |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
-| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
-| Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
-| Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT) - %Discount          |
-| Total         | DOUBLE   |        | -     | yes   | -    | Gross - (Gross * Discount / 100) + (Gross * Taxes / 100) + VAT     |
+| Gross         | DECMIAL  |        | -     | yes   | -    | SUM(SalesInvoiceItem.Gross)                    |
+| Discount      | DECMIAL  |        | -     | -     | -    | % Discount                                     |
+| Taxes         | DECMIAL  |        | -     | -     | -    | % Taxes (other than VAT)                       |
+| VAT           | DECMIAL  |        | -     | yes   | -    | SUM(SalesInvoiceItem.VAT) - %Discount          |
+| Total         | DECMIAL  |        | -     | yes   | -    | Gross - (Gross * Discount / 100) + (Gross * Taxes / 100) + VAT     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
@@ -51,9 +51,9 @@ Sales Order confirms the sale of goods or services, once it is done, an invoice 
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | UoM           | INTEGER  |        | no    | -     | yes  | Reference to [UoM](UoM)                                     |
-| Price         | DOUBLE   |        | no    | -     | -    |                                                             |
-| Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
-| VAT           | DOUBLE   |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT           |
-| Gross         | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                   |
+| Price         | DECMIAL  |        | no    | -     | -    |                                                             |
+| Net           | DECMIAL  |        | -     | yes   | -    | Quantity * Price                                            |
+| VAT           | DECMIAL  |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT           |
+| Gross         | DECMIAL  |        | -     | yes   | -    | Net + VAT                                                   |
 
 
