@@ -14,13 +14,13 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | Date          | DATE     |        | no    | -     | -    |                                                |
 | Due           | DATE     |        | -     | -     | -    |                                                |
 | Supplier      | INTEGER  |        | no    | -     | yes  | Reference to [Suppliers](Suppliers)            |
-| Net           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Net)                   |
+| Net           | DECMIAL  |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Net)                   |
 | Currency      | INTEGER  |        | -     | -     | yes  | Reference to [Currency](Currencies)            |
-| Gross         | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Gross)                 |
-| Discount      | DOUBLE   |        | -     | -     | -    | % Discount                                     |
-| Taxes         | DOUBLE   |        | -     | -     | -    | % Taxes (other than VAT)                       |
-| VAT           | DOUBLE   |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Net * %VAT)            |
-| Total         | DOUBLE   |        | -     | yes   | -    | Gross - (Gross * Discount / 100) + (Gross * Taxes / 100) + VAT     |
+| Gross         | DECMIAL  |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Gross)                 |
+| Discount      | DECMIAL  |        | -     | -     | -    | % Discount                                     |
+| Taxes         | DECMIAL  |        | -     | -     | -    | % Taxes (other than VAT)                       |
+| VAT           | DECMIAL  |        | -     | yes   | -    | SUM(PurchaseInvoiceItem.Net * %VAT)            |
+| Total         | DECMIAL  |        | -     | yes   | -    | Gross - (Gross * Discount / 100) + (Gross * Taxes / 100) + VAT     |
 | Conditions    | VARCHAR  | 200    | -     | -     | -    | Conditions about payment                       |
 | PaymentMethod | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
 | SentMethod    | INTEGER  |        | -     | -     | yes  | Reference to [Methods](Methods)                |
@@ -46,8 +46,8 @@ Purchase Order is the official offer documenting the exact requirement of the bu
 | Name          | VARCHAR  | 2000   | no    | -     | -    | Free text representing Product/Service                      |
 | Quantity      | DOUBLE   |        | no    | -     | -    |                                                             |
 | UoM           | INTEGER  |        | no    | -     | yes  | Reference to [UoM](UoM)                                     |
-| Price         | DOUBLE   |        | no    | -     | -    |                                                             |
-| Net           | DOUBLE   |        | -     | yes   | -    | Quantity * Price                                            |
-| VAT           | DOUBLE   |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT           |
-| Gross         | DOUBLE   |        | -     | yes   | -    | Net + VAT                                                   |
+| Price         | DECMIAL  |        | no    | -     | -    |                                                             |
+| Net           | DECMIAL  |        | -     | yes   | -    | Quantity * Price                                            |
+| VAT           | DECMIAL  |        | -     | -     | -    | Net * 0.2(depends of the country, for now 20% VAT           |
+| Gross         | DECMIAL  |        | -     | yes   | -    | Net + VAT                                                   |
 
