@@ -44,6 +44,7 @@ Sales Order confirms the sale of goods or services, once it is done, an invoice 
 
 * Entity Type: `Dependent Entity`
 * Layout Type: `Manage Details Entities`
+* Module: https://github.com/codbex/codbex-orders
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                                 |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ----------------------------------------------------------- |
