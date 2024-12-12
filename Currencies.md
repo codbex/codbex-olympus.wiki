@@ -6,6 +6,7 @@ This gives us opportunity to work with different currencies.
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-currencies
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
