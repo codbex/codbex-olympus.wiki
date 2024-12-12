@@ -6,6 +6,7 @@ Opportunity is a Lead that has more concrete interest in being a customer
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-opportunities
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
