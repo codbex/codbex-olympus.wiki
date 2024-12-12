@@ -6,6 +6,7 @@ Product category is a characteristic of the product that puts it in a group base
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-products
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
