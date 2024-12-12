@@ -6,6 +6,7 @@ Sales Order confirms the sale of goods or services, once it is done, an invoice 
 
 * Entity Type: `Primary Entity`
 * Layout Type: `Manage Entities`
+* Module: https://github.com/codbex/codbex-orders
 
 | Field         | Type     | Length | Null? | Calc? | Ref? | Description                                    |
 | ------------- | -------- | ------ | ----- | ----- | ---- | ---------------------------------------------- |
